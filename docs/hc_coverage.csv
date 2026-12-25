@@ -1,335 +1,335 @@
-"AA_Core Coverage - LAST UPDATED 2026-12-18 09:24. Rebuilt automatically every Friday by Coverage Manager (scheduled task WeeklyCoverageBuilder), immediately after the weekly performance run so prices and returns share one as-of date. 332 names: every row flagged `Core = Y` in Coverage Manager. Price/market cap from Yahoo Finance that morning, FMP per row where Yahoo had no answer; market cap USD at spot FX, price in local currency. Returns are from the Coverage Manager performance snapshot built 2026-12-18. Size: LC at or above USD 25,000M, else SMID. Valuation columns state their basis in the heading: Fwd P/E (NTM) forward, EV/Sales and EV/EBITDA trailing twelve months. Rating is joined by ticker from Ratings_CoreCoverage.xlsx and is yours to edit - this build never writes it."
+"AA_Core Coverage - LAST UPDATED 2026-12-25 09:22. Rebuilt automatically every Friday by Coverage Manager (scheduled task WeeklyCoverageBuilder), immediately after the weekly performance run so prices and returns share one as-of date. 332 names: every row flagged `Core = Y` in Coverage Manager. Price/market cap from Yahoo Finance that morning, FMP per row where Yahoo had no answer; market cap USD at spot FX, price in local currency. Returns are from the Coverage Manager performance snapshot built 2026-12-25. Size: LC at or above USD 25,000M, else SMID. Valuation columns state their basis in the heading: Fwd P/E (NTM) forward, EV/Sales and EV/EBITDA trailing twelve months. Rating is joined by ticker from Ratings_CoreCoverage.xlsx and is yours to edit - this build never writes it."
 
 #,Ticker,Company Name,Rating,Mkt Cap (USD $M),EV (USD $M),Size,Sector,Subsector,Sub-subsector,Core Coverage,Ccy,Price (local),% of 52W High,Fwd P/E (NTM),EV/Sales (TTM),EV/EBITDA (TTM),YTD,2025,2024,2023,2022,2021,2020,2019,3Y ann.,5Y ann.,Listing,Exchange,Country (HQ),Rpt Ccy
-1,LLY,Eli Lilly And Co,,1180237,1224855,LC,Biopharma,Large Pharma,,Y,USD,1325.0,90,26,14.2,26.3,24,40,33,61,34,66,31,16,33,39,Primary,NYSE,United States,USD
-2,ABBV,AbbVie Common Stock,,503559,574102,LC,Biopharma,Large Pharma,,Y,USD,284.88,94,18,8.7,18.0,28,33,19,0,24,32,28,1,27,21,Primary,NYSE,United States,USD
-3,ROG.SW,Roche,,364828,391983,LC,Biopharma,Large Pharma,,Y,CHF,397.5,96,18,5.4,14.2,25,33,9,-13,-21,26,2,33,22,4,Primary,SIX,Switzerland,CHF
-4,MRK,Merck & Co Inc,,339933,384186,LC,Biopharma,Large Pharma,,Y,USD,137.89,88,15,5.7,13.0,35,10,-6,1,49,2,-7,22,12,16,Primary,NYSE,United States,USD
-5,NVS,Novartis AG,,282727,322165,LC,Biopharma,Large Pharma,,Y,USD,149.7,88,15,5.6,13.4,12,47,0,16,8,-4,3,27,19,16,ADR/Cross-listed,NYSE,Switzerland,USD
-6,AZN,AstraZeneca PLC,,272497,298656,LC,Biopharma,Large Pharma,,Y,USD,175.7,83,16,4.8,14.0,-3,43,-1,1,19,20,3,36,12,12,ADR/Cross-listed,NYSE,United Kingdom,USD
-7,AMGN,Amgen Inc,,255283,296100,LC,Biopharma,Large Pharma,,Y,USD,471.95,97,19,7.6,16.8,48,30,-7,13,20,1,-2,28,23,20,Primary,NASDAQ,United States,USD
-8,GILD,Gilead Sciences Inc,,191707,209986,LC,Biopharma,Large Pharma,,Y,USD,154.56,86,15,6.8,14.3,29,37,19,-2,24,30,-7,8,29,21,Primary,NASDAQ,United States,USD
-9,NVO,Novo Nordisk A/S,,177043,189663,LC,Biopharma,Large Pharma,,Y,USD,40.21,63,11,4.0,7.3,-17,-39,-16,55,23,64,23,29,-24,-3,ADR/Cross-listed,NYSE,Denmark,DKK
-10,PFE,Pfizer Inc,,148253,197382,LC,Biopharma,Large Pharma,,Y,USD,26.01,83,9,3.1,7.9,11,1,-2,-41,-10,67,3,-7,5,-11,Primary,NYSE,United States,USD
-11,VRTX,Vertex Pharmaceuticals Inc,,133957,134132,LC,Biopharma,Large Pharma,,Y,USD,528.35,92,27,10.4,26.3,17,13,-1,41,32,-7,8,32,9,20,Primary,NASDAQ,United States,USD
-12,SNY,Sanofi SA,,124209,139070,LC,Biopharma,Large Pharma,,Y,USD,51.72,94,10,2.5,8.8,13,5,1,7,0,7,0,20,7,6,ADR/Cross-listed,NASDAQ,France,EUR
-13,BMY,Bristol-Myers Squibb Company,,110238,142467,LC,Biopharma,Large Pharma,,Y,USD,53.93,79,8,2.8,7.8,4,0,16,-26,19,3,0,28,7,2,Primary,NYSE,United States,USD
-14,REGN,Regeneron Pharmaceuticals Inc,,105902,99308,LC,Biopharma,Large Pharma,,Y,USD,1023.72,96,14,5.9,17.6,33,9,-19,22,14,31,29,1,7,11,Primary,NASDAQ,United States,USD
-15,MRNA,Moderna Inc,,97939,96997,LC,Biopharma,Large Pharma,,Y,USD,242.05,86,,38.4,,721,-29,-58,-45,-29,143,434,28,42,-4,Primary,NASDAQ,United States,USD
-16,GSK,GSK plc,,97206,123877,LC,Biopharma,Large Pharma,,Y,USD,48.23,78,10,2.9,8.4,2,51,-5,10,-17,27,-18,29,14,6,ADR/Cross-listed,NYSE,United Kingdom,GBP
-17,2359.HK,WUXI Apptech,,74100,67016,LC,Biopharma,,,Y,HKD,191.3,87,17,8.0,15.5,96,77,-27,-2,-39,7,120,100,38,8,ADR/Cross-listed,HKEX,China,CNY
-18,4519,Chugai,,72281,66900,LC,Biopharma,,,Y,JPY,7093.0,66,20,7.6,15.2,-13,22,33,61,-8,-31,65,60,12,17,Primary,TSE,Japan,JPY
-19,ARGX,argenx SE - ADR,,71758,66621,LC,Biopharma,Large Pharma,,Y,USD,1141.08,94,33,11.3,35.0,36,37,62,0,8,19,83,67,36,30,ADR/Cross-listed,NASDAQ,Netherlands,USD
-20,TAK,Takeda Pharmaceutical Co Ltd,,67221,97805,LC,Biopharma,Specialty & Generic Pharma,,Y,USD,21.04,91,40,3.4,11.6,35,20,-3,-9,14,-25,-8,17,18,10,ADR/Cross-listed,NYSE,Japan,JPY
-21,CSL,CSL Ltd,,61149,70532,LC,Biopharma,,,Y,AUD,196.94,93,21,4.5,13.9,17,-37,0,1,0,4,4,51,-9,-5,Primary,ASX,Australia,USD
-22,UCB,UCB SA,,59165,62187,LC,Biopharma,,,Y,EUR,289.8,93,18,6.8,18.5,22,25,146,9,-26,21,21,1,58,26,Primary,Euronext Brussels,Belgium,EUR
-23,BAYN,Bayer AG,,57374,90378,LC,Biopharma,Large Pharma,,Y,EUR,54.54,93,11,1.8,7.4,48,93,-42,-27,6,1,-31,26,20,5,Primary,XETRA,Germany,EUR
-24,SUNPHARMA,Sun Pharmaceutical Industries Ltd,,56424,53138,LC,Biopharma,,,Y,INR,2170.8,100,35,8.0,28.7,27,-8,51,27,20,44,38,1,21,24,Primary,NSE,India,INR
-25,ONC,BeOne Medicines AG,,50783,47063,LC,Biopharma,Biotech,,Y,USD,444.58,97,40,7.1,35.4,46,64,2,-18,-19,5,56,18,35,10,ADR/Cross-listed,NASDAQ,Switzerland,USD
-26,207940,Samsung Biologics Co Ltd,,49667,48696,LC,Biopharma,,,Y,KRW,1377000.0,69,30,12.2,23.7,-19,16,25,-7,-8,9,91,12,8,-1,Primary,KRX,South Korea,KRW
-27,GALD.SW,Galderma Group AG,,48431,50308,LC,Biopharma,Specialty & Generic Pharma,,Y,CHF,180.3,91,33,8.5,36.3,11,61,,,,,,,,,Primary,SIX,Switzerland,USD
-28,TEVA,Teva Pharmaceutical Industries Ltd,,45903,58816,LC,Biopharma,Specialty & Generic Pharma,,Y,USD,39.34,88,13,3.4,13.4,26,42,111,14,14,-17,-2,-36,57,37,ADR/Cross-listed,NYSE,Israel,USD
-29,600276.SS,Jiangsu Hengrui Pharmaceuticals Co Ltd,,45219,39158,LC,Biopharma,Specialty & Generic Pharma,,Y,CNY,45.6,69,30,8.0,26.5,-23,30,2,18,-24,-45,53,100,1,-1,Primary,SSE,China,CNY
-30,BIIB,Biogen Inc,,43832,50329,LC,Biopharma,Large Pharma,,Y,USD,296.52,95,18,4.9,15.2,68,15,-41,-7,15,-2,-17,-1,6,5,Primary,NASDAQ,United States,USD
-31,4578.T,OTSUKA HLDGS CO LTD,,40547,38807,LC,Biopharma,Large Pharma,,Y,JPY,12160.0,89,23,2.3,10.3,38,5,65,25,6,-4,-8,11,35,26,Primary,TSE,Japan,JPY
-32,SDZ,Sandoz Group AG,,40402,44335,LC,Biopharma,,,Y,CHF,81.06,93,21,3.8,28.3,41,58,39,,,,,,46,,Primary,SIX,Switzerland,USD
-33,HLN,Haleon plc,,40174,49678,LC,Biopharma,Specialty & Generic Pharma,,Y,USD,9.2,82,15,3.5,13.6,-7,8,18,4,,,,,6,,ADR/Cross-listed,NYSE,United Kingdom,GBP
-34,RVMD,Revolution Medicines Inc,,39261,36821,LC,Biopharma,Biotech,,Y,USD,181.52,81,,186.4,,128,82,53,20,-5,-36,,,90,48,Primary,NASDAQ,United States,USD
-35,RPRX,Royalty Pharma plc,,38392,46435,LC,Biopharma,Biotech,,Y,USD,66.77,90,11,17.7,27.5,76,55,-6,-27,1,-19,,,38,14,Primary,NASDAQ,United Kingdom,USD
-36,INSM,Insmed Inc,,37424,37008,LC,Biopharma,Biotech,,Y,USD,170.3,91,252,24.4,,-2,152,123,55,-27,-18,39,82,81,44,Primary,NASDAQ,United States,USD
-37,DIVISLAB.NS,Divi's Laboratories Limited,,36394,36152,LC,Biopharma,Specialty & Generic Pharma,,Y,INR,12655.0,97,72,27.4,71.8,99,5,57,15,-26,22,110,26,51,24,Primary,NSE,India,INR
-38,068270.KS,"Celltrion, Inc.",,35779,37707,LC,Biopharma,Biotech,,Y,KRW,211500.0,88,27,9.3,24.5,23,1,-2,26,-16,-44,102,-15,11,5,Primary,KRX,South Korea,KRW
-39,4568.T,"Daiichi Sankyo Company, Limited",,33568,32450,LC,Biopharma,Large Pharma,,Y,JPY,2975.0,82,21,2.3,14.0,-8,-22,14,-8,47,-17,48,109,-7,3,Primary,TSE,Japan,JPY
-40,NSIS-B.CO,Novonesis A/S (fka Novozymes),,30818,33682,LC,Biopharma,,,Y,DKK,462.0,95,26,7.2,19.2,14,2,11,9,-34,56,9,14,10,-1,Primary,OMX Copenhagen,Denmark,EUR
-41,ROIV,Roivant Sciences Ltd,,30649,26548,LC,Biopharma,Biotech,,Y,USD,42.3,89,,646.2,,95,83,5,41,-21,-1,,,57,31,ADR/Cross-listed,NASDAQ,United Kingdom,USD
-42,4503.T,Astellas Pharma Inc.,,29743,30899,LC,Biopharma,Large Pharma,,Y,JPY,2678.5,88,9,2.1,6.6,32,43,-5,-13,10,20,-13,37,22,12,Primary,TSE,Japan,JPY
-43,3692.HK,Hansoh Pharmaceutical Group Company Limited,,28135,23182,LC,Biopharma,Specialty & Generic Pharma,,Y,HKD,36.36,82,26,9.8,24.7,2,111,12,7,-21,-49,44,,36,16,ADR/Cross-listed,HKEX,China,CNY
-44,2269.HK,WuXi Biologics (Cayman) Inc.,,25092,23553,LC,Biopharma,Biotech,,Y,HKD,47.76,82,22,6.7,17.5,52,79,-41,-51,-35,-9,210,97,19,-12,ADR/Cross-listed,HKEX,China,CNY
-45,INCY,Incyte Corp,,24126,20308,SMID,Biopharma,Large Pharma,,Y,USD,118.36,89,14,3.4,10.0,20,43,10,-22,9,-16,0,37,25,10,Primary,NASDAQ,United States,USD
-46,UTHR,United Therapeutics Corp,,23766,21698,SMID,Biopharma,Specialty & Generic Pharma,,Y,USD,558.04,91,18,6.8,16.1,15,38,60,-21,29,42,72,-19,31,23,Primary,NASDAQ,United States,USD
-47,ALNY,"Alnylam Pharmaceuticals, Inc.",,22933,22342,SMID,Biopharma,Large Pharma,,Y,USD,171.22,40,16,4.5,21.6,-57,69,23,-19,40,30,13,58,-3,-3,Primary,NASDAQ,United States,USD
-48,VTRS,Viatris Inc,,22471,34044,SMID,Biopharma,Specialty & Generic Pharma,,Y,USD,19.6,92,7,2.3,7.8,62,5,20,2,-14,-26,-7,-27,30,13,Primary,NASDAQ,United States,USD
-49,BNTX,BioNTech SE - ADR,,21391,7110,SMID,Biopharma,Large Pharma,,Y,USD,86.28,70,,2.7,,-9,-16,8,-30,-41,216,141,,-6,-21,ADR/Cross-listed,NASDAQ,Germany,EUR
-50,SMMT,Summit Therapeutics Inc,,18746,18137,SMID,Biopharma,Biotech,,Y,USD,23.44,80,,,,34,-2,584,-39,58,-43,194,39,112,36,Primary,NASDAQ,United States,USD
-51,BBIO,BridgeBio Pharma Inc,,17943,19782,SMID,Biopharma,Biotech,,Y,USD,92.11,99,,20.9,,20,179,-32,430,-54,-77,103,,34,17,Primary,NASDAQ,United States,USD
-52,KYMR,Kymera Therapeutics Inc,,15702,14807,SMID,Biopharma,Biotech,,Y,USD,159.0,87,,144.8,,104,93,58,2,-61,2,,,85,24,Primary,NASDAQ,United States,USD
-53,MDGL,Madrigal Pharmaceuticals Inc,,10799,10192,SMID,Biopharma,Biotech,,Y,USD,464.88,76,57,7.1,,-20,89,33,-20,243,-24,22,-19,26,43,Primary,NASDAQ,United States,USD
-54,RYTM,Rhythm Pharmaceuticals Inc,,8881,8666,SMID,Biopharma,Biotech,,Y,USD,127.82,99,,30.9,,19,91,22,58,192,-66,29,-15,42,65,Primary,NASDAQ,United States,USD
-55,PCVX,Vaxcyte Inc,,7812,6742,SMID,Biopharma,Biotech,,Y,USD,49.35,54,,,,7,-44,30,31,102,-10,,,-6,17,Primary,NASDAQ,United States,USD
-56,IMVT,Immunovant Inc,,7336,6614,SMID,Biopharma,Biotech,,Y,USD,35.45,78,,,,39,3,-41,137,108,-82,191,,-5,35,Primary,NASDAQ,United States,USD
-57,CYTK,"Cytokinetics, Inc.",,7124,7421,SMID,Biopharma,Biotech,,Y,USD,51.14,58,,65.5,,-20,35,-44,82,1,119,96,68,12,6,Primary,NASDAQ,United States,USD
-58,ARWR,Arrowhead Pharmaceuticals Inc,,6567,6785,SMID,Biopharma,Biotech,,Y,USD,46.45,49,,15.1,,-30,253,-39,-25,-39,-14,21,411,18,-8,Primary,NASDAQ,United States,USD
-59,SRRK,Scholar Rock Holding Corp,,5606,5396,SMID,Biopharma,Biotech,,Y,USD,45.95,74,,9465.8,,4,2,130,108,-64,-49,268,-43,37,13,Primary,NASDAQ,United States,USD
-60,IONS,Ionis Pharmaceuticals Inc,,4630,4862,SMID,Biopharma,Biotech,,Y,USD,27.8,32,,5.1,,-65,126,-31,34,24,-46,-6,12,-18,-3,Primary,NASDAQ,United States,USD
-61,PBLS,"Parabilis Medicines, Inc.",,4452,3622,SMID,Biopharma,Biotech,,Y,USD,35.54,84,,1601.2,,,,,,,,,,,,Primary,NASDAQ,United States,USD
-62,CRSP,Crispr Therapeutics AG,,4077,2584,SMID,Biopharma,Biotech,,Y,USD,42.03,66,,102.7,,-20,33,-37,54,-46,-51,151,113,-12,-13,ADR/Cross-listed,NASDAQ,Switzerland,USD
-63,VIRP.PA,Virbac SA,,3339,3541,SMID,Biopharma,Specialty & Generic Pharma,,Y,EUR,372.0,95,16,2.2,11.3,4,13,-12,58,-46,79,1,108,3,-2,Primary,Euronext Paris,France,EUR
-64,KARD,"Kardigan, Inc.",,1382,923,SMID,Biopharma,Biotech,,Y,USD,14.77,55,,,,,,,,,,,,,,Primary,NASDAQ,United States,USD
-65,VETO.PA,Vetoquinol SA,,1104,865,SMID,Biopharma,Specialty & Generic Pharma,,Y,EUR,88.7,95,15,1.5,7.5,8,13,-26,18,-33,59,31,28,-3,-6,Primary,Euronext Paris,France,EUR
-66,AAPL,Apple Inc.,,4777164,4814921,LC,Tech,,,Y,USD,328.73,91,31,10.1,28.1,21,9,31,49,-26,35,82,89,19,14,Primary,NASDAQ,United States,USD
-67,NVDA,NVIDIA Corporation,,3306480,3268462,LC,Tech,,,Y,USD,137.77,57,8,9.0,13.4,-26,39,171,239,-50,125,122,77,40,38,Primary,NASDAQ,United States,USD
-68,MSFT,Microsoft Corporation,,3261585,3331007,LC,Tech,,,Y,USD,439.2,79,18,9.6,16.2,-8,16,13,58,-28,52,43,58,6,7,Primary,NASDAQ,United States,USD
-69,AMZN,"Amazon.com, Inc.",,2805252,2995867,LC,Tech,,,Y,USD,259.43,90,24,3.8,16.3,12,5,44,81,-50,2,76,23,19,9,Primary,NASDAQ,United States,USD
-70,TSLA,"Tesla, Inc.",,1486356,1457354,LC,Tech,,,Y,USD,376.03,75,174,14.1,142.5,-16,11,63,102,-65,50,743,26,14,4,Primary,NASDAQ,United States,USD
-71,V,Visa Inc,,789792,798664,LC,Financials,,,Y,USD,423.64,96,25,17.4,25.1,22,12,22,26,-3,0,17,43,19,16,Primary,NYSE,United States,USD
-72,JNJ,Johnson & Johnson,,608857,636280,LC,MedTech,Diversified MedTech,,Y,USD,252.92,87,22,6.4,18.4,25,47,-5,-9,6,11,11,16,21,12,Primary,NYSE,United States,USD
-73,MA,Mastercard Inc,,562579,576053,LC,Financials,,,Y,USD,645.77,95,28,15.9,25.0,14,9,24,23,-3,1,20,59,16,14,Primary,NYSE,United States,USD
-74,UNH,UnitedHealth Group Inc,,312855,358637,LC,Healthcare Services,Mgd Care,,Y,USD,349.16,76,15,0.8,12.4,9,-33,-2,1,7,45,21,20,-11,-5,Primary,NYSE,United States,USD
-75,TMO,Thermo Fisher Scientific Inc,,263826,299135,LC,MedTech,Life Science Tools,,Y,USD,712.05,98,26,6.3,24.7,23,12,-2,-3,-17,44,44,46,12,2,Primary,NYSE,United States,USD
-76,CRWD,"CrowdStrike Holdings, Inc.",,248477,243934,LC,Tech,,,Y,USD,241.1,84,145,42.5,1271.4,106,37,34,142,-49,-3,325,,55,36,Primary,NASDAQ,United States,USD
-77,NFLX,Netflix Inc,,248351,257657,LC,Tech,,,Y,USD,60.48,56,16,5.2,16.1,-35,5,83,65,-51,11,67,21,8,1,Primary,NASDAQ,United States,USD
-78,LIN,Linde plc,,225979,248734,LC,Materials,,,Y,USD,492.24,90,25,6.9,18.0,17,3,3,28,-4,33,26,39,8,10,ADR/Cross-listed,NASDAQ,United Kingdom,USD
-79,WELL,Welltower Inc,,186667,205581,LC,Real Estate,Healthcare Real Estate,,Y,USD,254.45,99,86,14.9,55.6,39,50,43,42,-21,37,-17,23,44,28,Primary,NYSE,United States,USD
-80,ABT,Abbott Laboratories,,179585,206725,LC,MedTech,Diversified MedTech,,Y,USD,103.69,80,17,4.3,18.0,-15,13,5,2,-21,31,28,22,1,-4,Primary,NYSE,United States,USD
-81,ADI,Analog Devices Inc,,175144,181737,LC,Tech,,,Y,USD,362.86,81,18,12.0,23.1,35,30,9,23,-5,21,27,41,25,18,Primary,NASDAQ,United States,USD
-82,DHR,Danaher Corp,,164739,186839,LC,MedTech,Life Science Tools,,Y,USD,234.16,96,25,7.3,22.6,3,0,0,-1,-19,49,45,50,2,-3,Primary,NYSE,United States,USD
-83,ISRG,Intuitive Surgical Inc,,142200,138158,LC,MedTech,Surgery,Surgical Robotics,Y,USD,410.22,68,33,11.9,30.9,-28,9,55,27,-26,32,38,23,8,4,Primary,NASDAQ,United States,USD
-84,SPGI,S&P Global Inc,,131609,142751,LC,Financials,,,Y,USD,453.98,87,23,8.8,17.0,-7,6,14,33,-28,45,21,62,4,1,Primary,NYSE,United States,USD
-85,SPOT,Spotify Technology SA,,119647,112546,LC,Tech,,,Y,USD,582.15,89,34,5.6,38.0,0,30,138,138,-66,-26,110,32,44,20,ADR/Cross-listed,NYSE,Luxembourg,EUR
-86,MCK,McKesson Corp,,119023,123697,LC,Healthcare Services,Distributors,,Y,USD,1030.89,92,20,0.3,16.9,26,45,24,24,52,44,27,27,33,35,Primary,NYSE,United States,USD
-87,MDT,Medtronic plc,,114533,134162,LC,MedTech,Diversified MedTech,,Y,USD,93.39,88,15,3.5,13.1,0,24,0,10,-23,-10,6,27,7,2,ADR/Cross-listed,NYSE,Ireland,USD
-88,SYK,Stryker Corp,,110735,122897,LC,MedTech,Orthopedics,,Y,USD,290.88,75,18,4.7,16.4,-17,-1,21,24,-7,10,18,35,1,4,Primary,NYSE,United States,USD
-89,HCA,HCA Healthcare Inc,,101041,152448,LC,Healthcare Services,Hospitals,,Y,USD,483.7,87,15,1.9,9.7,4,57,12,14,-6,58,12,20,23,15,Primary,NYSE,United States,USD
-90,CVS,CVS Health Corp,,100144,160554,LC,Healthcare Services,Mgd Care,,Y,USD,78.27,71,9,0.4,9.3,2,84,-41,-13,-8,55,-5,17,5,-2,Primary,NYSE,United States,USD
-91,UPS,United Parcel Service Inc,,92946,116629,LC,Industrials,,,Y,USD,109.16,89,14,1.3,9.6,17,-16,-16,-6,-16,30,49,24,-7,-8,Primary,NYSE,United States,USD
-92,KKR,KKR & Co Inc,,82114,89275,LC,Financials,,,Y,USD,89.44,65,12,3.7,,-29,-13,80,80,-37,86,41,52,3,5,Primary,NYSE,United States,USD
-93,MCO,Moody's Corp,,80319,86316,LC,Financials,,,Y,USD,465.82,85,25,10.6,21.3,-8,9,22,42,-28,36,23,71,7,4,Primary,NYSE,United States,USD
-94,ELV,Elevance Health Inc,,79282,72193,LC,Healthcare Services,Mgd Care,,Y,USD,366.95,81,12,0.4,8.3,7,-3,-21,-7,12,46,8,16,-6,-2,Primary,NYSE,United States,USD
-95,CP,Canadian Pacific Kansas City Ltd,,76576,94201,LC,Industrials,,,Y,USD,87.98,91,21,8.5,16.1,20,2,-8,7,5,5,37,45,6,5,ADR/Cross-listed,NYSE,Canada,CAD
-96,CNI,Canadian National Railway Co,,70771,86778,LC,Industrials,,,Y,USD,118.01,90,18,6.8,13.3,22,-1,-18,8,-1,14,24,24,1,1,ADR/Cross-listed,NYSE,Canada,CAD
-97,CI,Cigna Group,,66866,90713,LC,Healthcare Services,Mgd Care,,Y,USD,253.76,80,8,0.3,7.1,-6,2,-6,-8,47,12,2,8,-3,5,Primary,NYSE,United States,USD
-98,COR,Cencora Inc,,66511,75092,LC,Healthcare Services,Distributors,,Y,USD,349.36,93,16,0.2,13.1,4,51,10,25,26,44,23,24,21,24,Primary,NYSE,United States,USD
-99,BSX,Boston Scientific Corp,,65719,77063,LC,MedTech,Cardiovascular,,Y,USD,45.34,45,14,3.7,13.8,-52,7,55,25,9,18,-20,28,-7,2,Primary,NYSE,United States,USD
-100,HOOD,Robinhood Markets Inc,,65223,62946,LC,Financials,,,Y,USD,72.43,57,22,12.4,,-36,204,192,57,-54,,,,82,31,Primary,NASDAQ,United States,USD
-101,EW,Edwards Lifesciences Corp,,61123,57182,LC,MedTech,Cardiovascular,,Y,USD,106.3,98,31,8.6,27.3,25,15,-3,2,-42,42,17,52,12,-3,Primary,NYSE,United States,USD
-102,CAH,Cardinal Health Inc,,61101,64652,LC,Healthcare Services,Distributors,,Y,USD,264.35,92,18,0.3,14.7,30,76,19,34,54,0,10,18,40,43,Primary,NYSE,United States,USD
-103,LONN CH,Lonza Group AG,,56447,60686,LC,MedTech,Life Science Tools,CDMO,Y,CHF,701.6,98,31,7.7,22.0,32,1,53,-21,-40,35,62,40,27,-1,Primary,SIX,Switzerland,CHF
-104,BDX,Becton Dickinson and Co,,56304,72453,LC,MedTech,Hospital Supply & Equipment,,Y,USD,207.3,93,15,3.7,13.3,39,-13,-5,-3,5,2,-7,22,6,3,Primary,NYSE,United States,USD
-105,IDXX,IDEXX Laboratories Inc,,55694,56469,LC,Healthcare Services,Animal Health,,Y,USD,706.9,96,42,12.1,33.8,4,64,-26,36,-38,32,91,40,9,3,Primary,NASDAQ,United States,USD
-106,MDLN,Medline Inc,,54925,63952,LC,Healthcare Services,Distributors,,Y,USD,41.94,82,27,2.1,23.7,0,,,,,,,,,,Primary,NASDAQ,United States,USD
-107,SHL GY,Siemens Healthineers AG,,52734,65792,LC,MedTech,Hospital Supply & Equipment,,Y,EUR,44.1,93,17,2.6,15.0,1,-11,-1,15,-28,59,0,20,-4,-5,Primary,XETRA,Germany,EUR
-108,A,"Agilent Technologies, Inc.",,52196,53999,LC,MedTech,Life Science Tools,,Y,USD,185.19,98,25,7.2,27.3,37,2,-3,-6,-6,36,40,28,11,5,Primary,NYSE,United States,USD
-109,HUM,Humana Inc,,51538,39804,LC,Healthcare Services,Mgd Care,,Y,USD,429.11,93,21,0.3,13.1,69,2,-44,-10,11,14,13,29,-1,0,Primary,NYSE,United States,USD
-110,7741.T,Hoya Corporation,,50982,47763,LC,MedTech,Ophthalmology,,Y,JPY,24910.0,82,36,7.6,18.8,7,21,13,40,-25,21,38,60,14,9,Primary,TSE,Japan,JPY
-111,WAT,Waters Corp,,47612,52534,LC,MedTech,Life Science Tools,,Y,USD,484.42,98,29,9.4,29.9,28,2,13,-4,-8,51,6,24,15,7,Primary,NYSE,United States,USD
-112,VTR,Ventas Inc,,47403,59869,LC,Real Estate,Healthcare Real Estate,,Y,USD,89.64,88,142,8.9,24.3,18,35,22,15,-9,8,-10,3,26,16,Primary,NYSE,United States,USD
-113,NTRA,"Natera, Inc.",,47024,46165,LC,MedTech,Diagnostics,,Y,USD,324.29,74,,15.9,,42,45,153,56,-57,-6,195,141,78,28,Primary,NASDAQ,United States,USD
-114,IQV,IQVIA Holdings Inc.,,44313,58205,LC,Healthcare Services,CRO / Health Data,,Y,USD,268.89,95,19,3.4,18.7,19,15,-15,13,-27,57,16,33,6,0,Primary,NYSE,United States,USD
-115,VEEV,Veeva Systems Inc.,,43468,35888,LC,Healthcare Services,HIT,,Y,USD,265.42,81,26,10.0,31.5,19,6,9,19,-37,-6,94,57,13,1,Primary,NYSE,United States,USD
-116,ALC,Alcon Inc.,,36145,39677,LC,MedTech,Ophthalmology,,Y,USD,75.24,86,19,3.6,16.6,-4,-7,9,14,-21,32,17,,0,-2,ADR/Cross-listed,NYSE,Switzerland,USD
-117,ILMN,"Illumina, Inc.",,34976,35952,LC,MedTech,Diagnostics,NextGen Sequencing,Y,USD,231.32,75,37,7.9,31.5,76,-2,-1,-31,-47,3,12,11,23,-9,Primary,NASDAQ,United States,USD
-118,GEHC,GE HealthCare Technologies Inc.,,34693,42274,LC,MedTech,Hospital Supply & Equipment,,Y,USD,76.73,85,14,2.0,11.8,-6,5,1,33,,,,,1,,Primary,NASDAQ,United States,USD
-119,RMD,Resmed Inc,,33350,32950,LC,MedTech,Sleep,,Y,USD,237.1,85,18,5.7,15.5,0,6,34,-17,-19,23,38,38,13,0,Primary,NYSE,United States,USD
-120,MTD,Mettler-Toledo International Inc,,33029,35000,LC,MedTech,Life Science Tools,,Y,USD,1660.55,92,31,8.3,28.0,19,14,1,-16,-15,49,44,40,12,1,ADR/Cross-listed,NYSE,Switzerland,USD
-121,ZTS,Zoetis Inc.,,31977,39701,LC,Healthcare Services,Animal Health,,Y,USD,78.7,59,12,4.2,9.8,-36,-22,-17,36,-40,48,26,56,-25,-19,Primary,NYSE,United States,USD
-122,LH,Labcorp Holdings Inc,,31009,37595,LC,Healthcare Services,Labs,,Y,USD,381.89,98,19,2.6,16.0,54,11,2,14,-24,54,20,34,22,9,Primary,NYSE,United States,USD
-123,CNC,Centene Corp,,30808,22764,LC,Healthcare Services,Mgd Care,,Y,USD,62.23,80,11,0.1,4.9,51,-32,-18,-10,0,37,-5,9,-6,-6,Primary,NYSE,United States,USD
-124,FRE,Fresenius SE & Co KGaA,,30068,40909,LC,Healthcare Services,Biosim,,Y,EUR,49.85,91,13,1.6,12.3,5,49,19,11,-24,-5,-23,20,24,10,Primary,XETRA,Germany,EUR
-125,DGX,Quest Diagnostics Inc,,29851,35451,LC,Healthcare Services,Labs,,Y,USD,271.33,99,23,3.0,15.1,59,17,12,-10,-8,48,14,31,28,12,Primary,NYSE,United States,USD
-126,DXCM,"DexCom, Inc.",,29650,29225,LC,MedTech,Diabetes,,Y,USD,79.5,86,25,5.7,19.5,20,-15,-37,10,-16,45,69,83,-14,-11,Primary,NASDAQ,United States,USD
-127,VLTO,Veralto Corp,,27995,29335,LC,Industrials,,,Y,USD,115.14,94,24,5.1,21.8,16,-2,24,,,,,,13,,Primary,NYSE,United States,USD
-128,PHG,Koninklijke Philips N.V.,,27569,33338,LC,MedTech,Sleep,,Y,USD,28.2,84,14,1.8,14.1,8,11,9,56,-58,-31,11,42,11,-2,ADR/Cross-listed,NYSE,Netherlands,EUR
-129,WST,West Pharmaceutical Services Inc,,26117,25966,LC,MedTech,Packaging,,Y,USD,374.91,86,36,7.6,27.0,37,-16,-7,50,-50,66,89,54,2,-3,Primary,NYSE,United States,USD
-130,COIN,Coinbase Global Inc,,24589,22653,SMID,Financials,,,Y,USD,92.87,35,37,4.2,83.4,-59,-9,43,391,-86,,,,-15,-18,Primary,NASDAQ,United States,USD
-131,GH,"Guardant Health, Inc.",,24082,24747,SMID,MedTech,Diagnostics,,Y,USD,178.01,93,,19.4,,74,234,13,-1,-73,-22,65,108,87,12,Primary,NASDAQ,United States,USD
-132,STE,STERIS plc,,24003,25521,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,247.18,92,20,4.1,15.2,-1,24,-6,20,-23,29,25,44,6,2,Primary,NYSE,United States,USD
-133,4543.T,Terumo Corporation,,23501,23535,SMID,MedTech,Cardiovascular,,Y,JPY,2572.5,94,25,3.1,15.4,15,-25,34,25,-22,13,12,26,4,3,Primary,TSE,Japan,JPY
-134,THC,Tenet Healthcare Corp,,23487,34056,SMID,Healthcare Services,Hospitals,,Y,USD,295.11,98,15,1.5,6.6,49,57,67,55,-40,105,5,122,58,32,Primary,NYSE,United States,USD
-135,AFRM,Affirm Holdings Inc,,23222,31511,SMID,Financials,,,Y,USD,68.5,76,14,6.9,35.8,-8,22,24,408,-90,,,,16,-7,Primary,NASDAQ,United States,USD
-136,STMN.SW,Straumann Holding AG,,21325,21394,SMID,MedTech,Dental,,Y,CHF,116.1,100,30,7.0,24.7,26,-17,-15,29,-45,89,9,55,-4,-8,Primary,SIX,Switzerland,CHF
-137,SOON,Sonova Holding AG,,21262,22504,SMID,MedTech,Hearing Aid,,Y,CHF,310.0,99,24,5.2,21.9,53,-29,10,28,-38,57,5,40,6,0,Primary,SIX,Switzerland,CHF
-138,ZBH,"Zimmer Biomet Holdings, Inc",,19709,26939,SMID,MedTech,Orthopedics,,Y,USD,104.14,93,12,3.1,10.6,17,-14,-12,-4,4,-17,4,45,-3,-1,Primary,NYSE,United States,USD
-139,TPL,Texas Pacific Land Corp,,18939,18587,SMID,Energy,,,Y,USD,274.58,50,4,19.2,23.0,-4,-22,115,-32,91,73,-3,45,17,17,Primary,NYSE,United States,USD
-140,MEDP,"Medpace Holdings, Inc.",,17651,17117,SMID,Healthcare Services,CRO,,Y,USD,631.04,91,32,6.0,27.0,12,69,8,44,-2,56,66,59,28,24,Primary,NASDAQ,United States,USD
-141,RVTY,"Revvity, Inc.",,17593,19765,SMID,MedTech,Life Science Tools,,Y,USD,157.59,92,26,6.7,21.9,63,-13,2,-22,-30,40,48,24,16,-3,Primary,NYSE,United States,USD
-142,SRT.DE,Sartorius AG,,17487,21427,SMID,MedTech,Life Science Tools,Bioprocessing,Y,EUR,236.5,96,36,5.5,20.5,24,11,-35,-20,-33,45,97,83,-5,-13,Primary,XETRA,Germany,EUR
-143,ERF FP,Eurofins Scientific SE,,16919,21045,SMID,MedTech,Diagnostics,,Y,EUR,92.42,99,19,2.7,12.8,50,28,-15,-11,-38,60,39,53,18,-2,ADR/Cross-listed,Euronext Paris,Luxembourg,EUR
-144,CRL,Charles River Lbrtrs ntrntl Inc,,16344,18996,SMID,Healthcare Services,CRO,,Y,USD,341.09,90,26,4.8,20.9,71,8,-22,8,-42,51,64,35,14,-1,Primary,NYSE,United States,USD
-145,ICLR,ICON PLC,,15789,18490,SMID,Healthcare Services,CRO,,Y,USD,210.76,96,18,2.2,17.4,16,-13,-26,46,-37,59,13,33,-9,-6,ADR/Cross-listed,NASDAQ,Ireland,USD
-146,GKOS,Glaukos Corporation,,15521,15290,SMID,MedTech,Ophthalmology,,Y,USD,262.2,95,186,22.1,,132,-25,89,82,-2,-41,38,-3,49,43,Primary,NYSE,United States,USD
-147,OHI,Omega Healthcare Investors Inc,,15275,19109,SMID,Real Estate,Healthcare Real Estate,,Y,USD,48.0,92,23,15.2,17.1,15,26,34,20,3,-12,-7,29,24,20,Primary,NYSE,United States,USD
-148,COLOB DC,Coloplast A/S,,15168,18177,SMID,MedTech,Urology,,Y,DKK,470.0,80,18,4.4,15.1,-10,-28,4,-2,-28,26,15,40,-12,-13,Primary,OMX Copenhagen,Denmark,DKK
-149,SOLV,Solventum Corporation,,14722,19565,SMID,MedTech,Diversified MedTech,,Y,USD,86.62,92,11,2.4,19.5,9,20,,,,,,,,,Primary,NYSE,United States,USD
-150,AHR,American Healthcare REIT Inc,,14711,16007,SMID,Real Estate,Healthcare Real Estate,,Y,USD,63.39,100,70,6.0,32.2,37,70,,,,,,,,,Primary,NYSE,United States,USD
-151,DOC,Healthpeak Properties Inc,,14462,23589,SMID,Real Estate,Healthcare Real Estate,,Y,USD,19.92,87,142,7.7,14.8,31,-15,9,-16,-28,24,-8,29,7,-5,Primary,NYSE,United States,USD
-152,RDOR3,Rede D'Or Sao Luiz SA,,13696,16059,SMID,Healthcare Services,Ex-US Facilities,,Y,BRL,35.9,77,13,1.6,6.9,-10,77,-9,-1,-33,-33,,,14,-1,Primary,B3,Brazil,BRL
-153,FICO,Fair Isaac Corp,,13537,18609,SMID,Tech,,,Y,USD,633.13,36,12,7.3,14.2,-63,-15,71,94,38,-15,36,100,-18,9,Primary,NYSE,United States,USD
-154,BTSG,Brightspring Health Services Inc,,13499,15160,SMID,Healthcare Services,Post-Acute,,Y,USD,67.84,92,28,1.0,21.8,81,120,,,,,,,,,Primary,NASDAQ,United States,USD
-155,ELAN,Elanco Animal Health Incorporated,,13270,16821,SMID,MedTech,Life Science Tools,,Y,USD,26.55,92,20,3.3,15.8,17,87,-19,22,-57,-7,4,-7,25,-1,Primary,NYSE,United States,USD
-156,BAX,Baxter International Inc.,,13192,20024,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,25.5,85,12,1.7,10.9,34,-33,-22,-22,-40,8,-3,28,-11,-20,Primary,NYSE,United States,USD
-157,TEM,"Tempus AI, Inc.",,13155,13950,SMID,MedTech,Diagnostics,,Y,USD,65.79,74,7074,9.2,,11,75,,,,,,,,,Primary,NASDAQ,United States,USD
-158,7733.T,Olympus Corporation,,13068,14175,SMID,MedTech,Hospital Supply & Equipment,Endoscopy,Y,JPY,1985.5,90,16,2.1,9.4,2,-15,17,-13,-11,18,34,101,-1,-3,Primary,TSE,Japan,JPY
-159,SNN,Smith & Nephew PLC,,12963,15994,SMID,MedTech,Orthopedics,,Y,USD,31.23,84,13,2.5,11.6,-2,37,-7,4,-20,-16,-10,31,8,2,ADR/Cross-listed,NYSE,United Kingdom,USD
-160,PEN,"Penumbra, Inc.",,12830,12366,SMID,MedTech,Cardiovascular,Peripheral,Y,USD,325.51,90,54,7.9,59.1,5,31,-6,13,-23,64,7,34,10,5,Primary,NYSE,United States,USD
-161,EHC,Encompass Health Corp,,12419,15146,SMID,Healthcare Services,Post-Acute,,Y,USD,126.56,88,18,2.4,10.0,20,16,39,13,17,-20,21,14,25,22,Primary,NYSE,United States,USD
-162,JAN,Janus Living Inc,,12302,11964,SMID,Real Estate,Healthcare Real Estate,Senior Housing REIT,Y,USD,36.09,100,356,14.2,55.2,,,,,,,,,,,Primary,NYSE,United States,USD
-163,BIM,bioMerieux SA,,11808,11556,SMID,MedTech,Diagnostics,,Y,EUR,93.7,81,20,2.7,10.3,-14,7,4,4,-21,9,46,39,-2,-4,Primary,Euronext Paris,France,EUR
-164,TECH,Bio-Techne Corporation,,11466,11400,SMID,MedTech,Life Science Tools,,Y,USD,72.99,100,32,9.3,35.0,,,,,,,,,,,Primary,NASDAQ,United States,USD
-165,MOH,Molina Healthcare Inc,,11418,6789,SMID,Healthcare Services,Mgd Care,,Y,USD,218.74,89,23,0.2,19.3,26,-40,-19,9,4,50,57,17,-16,-6,Primary,NYSE,United States,USD
-166,ENSG,Ensign Group Inc,,11325,13220,SMID,Healthcare Services,Post-Acute,,Y,USD,194.11,89,22,2.3,21.3,12,31,19,19,13,15,61,26,20,20,Primary,NASDAQ,United States,USD
-167,RGEN,Repligen Corporation,,11259,11088,SMID,MedTech,Life Science Tools,Bioprocessing,Y,USD,176.13,89,67,13.8,77.3,7,14,-20,6,-36,38,107,75,0,-8,Primary,NASDAQ,United States,USD
-168,COO,"The Cooper Companies, Inc.",,10839,13789,SMID,MedTech,Ophthalmology,,Y,USD,57.89,68,12,3.2,14.2,-29,-11,-3,14,-21,15,13,26,-14,-10,Primary,NASDAQ,United States,USD
-169,FMS,Fresenius Medical Care AG,,10713,21210,SMID,Healthcare Services,Dialysis,,Y,USD,20.64,78,7,1.0,7.3,-10,8,12,31,-48,-20,15,16,3,-5,ADR/Cross-listed,NYSE,Germany,EUR
-170,UHS,Universal Health Services Inc,,10522,16530,SMID,Healthcare Services,BH - Facilities,,Y,USD,182.51,75,8,0.9,6.2,-16,22,18,9,9,-5,-4,24,7,8,Primary,NYSE,United States,USD
-171,HNGE,Hinge Health Inc,,10395,10134,SMID,Healthcare Services,Benefits,,Y,USD,127.9,99,39,12.7,66.2,175,,,,,,,,,,Primary,NYSE,United States,USD
-172,FIVE,Five Below Inc,,10266,11616,SMID,Consumer,,,Y,USD,192.39,73,17,2.1,13.1,2,79,-51,21,-15,18,37,25,0,1,Primary,NASDAQ,United States,USD
-173,DVA,Davita Inc,,10245,23071,SMID,Healthcare Services,Dialysis,,Y,USD,162.87,66,10,1.6,8.1,43,-24,43,40,-34,-3,56,46,15,9,Primary,NYSE,United States,USD
-174,GMED,Globus Medical Inc,,10231,9822,SMID,MedTech,Orthopedics,,Y,USD,77.23,76,15,3.1,9.6,-12,6,55,-28,3,11,11,36,15,3,Primary,NYSE,United States,USD
-175,QGEN,Qiagen N.V.,,10065,10880,SMID,MedTech,Diagnostics,,Y,USD,48.74,84,18,5.1,14.5,9,2,2,-13,-10,5,56,-2,5,-2,ADR/Cross-listed,NYSE,Netherlands,USD
-176,ALGN,"Align Technology, Inc.",,10016,9018,SMID,MedTech,Dental,,Y,USD,142.1,71,12,2.2,9.4,-9,-25,-24,30,-68,23,92,33,-18,-25,Primary,NASDAQ,United States,USD
-177,PODD,Insulet Corporation,,9937,10391,SMID,MedTech,Diabetes,,Y,USD,143.25,48,18,3.3,15.0,-50,9,20,-26,11,4,49,116,-12,-11,Primary,NASDAQ,United States,USD
-178,CTRE,Caretrust REIT Inc,,9922,11513,SMID,Real Estate,Healthcare Real Estate,,Y,USD,38.51,88,20,18.7,21.8,10,39,26,27,-14,8,14,16,25,17,Primary,NYSE,United States,USD
-179,SCI,Service Corporation International,,9864,14864,SMID,Healthcare Services,Deathcare,,Y,USD,72.58,80,17,3.4,11.1,-5,-1,18,1,-1,47,9,16,3,3,Primary,NYSE,United States,USD
-180,BIO,"Bio-Rad Laboratories, Inc. Class A Common Stock",,9465,9164,SMID,MedTech,Life Science Tools,,Y,USD,351.94,89,35,3.5,22.3,16,-8,2,-23,-44,30,58,59,5,-14,Primary,NYSE,United States,USD
-181,HSIC,"Henry Schein, Inc.",,9313,13020,SMID,MedTech,Dental,,Y,USD,84.25,91,14,0.9,11.9,11,9,-9,-5,3,16,0,8,5,3,Primary,NASDAQ,United States,USD
-182,AVTR,"Avantor, Inc.",,9229,12449,SMID,MedTech,Life Science Tools,Lab Products / Chemicals,Y,USD,13.62,78,16,1.9,13.1,19,-46,-8,8,-50,50,55,,-15,-19,Primary,NYSE,United States,USD
-183,TXG,"10x Genomics, Inc.",,9226,8726,SMID,MedTech,Diagnostics,NextGen Sequencing,Y,USD,70.14,68,809,14.1,,330,14,-74,54,-76,5,86,,9,-13,Primary,NASDAQ,United States,USD
-184,BRKR,Bruker Corp,,8986,10604,SMID,MedTech,Life Science Tools,,Y,USD,58.84,85,24,3.0,19.3,25,-19,-20,8,-18,55,7,72,-7,-5,Primary,NASDAQ,United States,USD
-185,7701.T,Shimadzu Corporation,,8898,8803,SMID,MedTech,Life Science Tools,Analytical Instruments,Y,JPY,4975.0,99,23,2.4,14.1,22,-5,15,7,-22,22,18,60,10,2,Primary,TSE,Japan,JPY
-186,ATR,Aptargroup Inc,,8429,9635,SMID,MedTech,Packaging,,Y,USD,132.97,89,21,2.4,12.0,11,-21,29,14,-9,-10,20,24,3,4,Primary,NYSE,United States,USD
-187,TWST,Twist Bioscience Corporation,,8338,7866,SMID,MedTech,Life Science Tools,,Y,USD,122.3,56,1872,17.1,,286,-32,26,55,-69,-45,573,-9,52,7,Primary,NASDAQ,United States,USD
-188,6869.T,Sysmex Corporation,,8249,8237,SMID,MedTech,Diagnostics,,Y,JPY,2212.5,99,21,2.5,11.4,47,-46,13,-1,-48,26,68,43,-4,-13,Primary,TSE,Japan,JPY
-189,OSCR,Oscar Health Inc,,7944,937,SMID,Healthcare Services,Mgd Care,,Y,USD,25.57,66,10,0.1,1.0,78,7,47,272,-69,,,,49,25,Primary,NYSE,United States,USD
-190,PACS,PACS Group Inc,,7776,11102,SMID,Healthcare Services,Post-Acute,,Y,USD,48.99,95,17,1.9,22.3,28,193,,,,,,,,,Primary,NYSE,United States,USD
-191,DBX,"Dropbox, Inc.",,7608,10422,SMID,Tech,,,Y,USD,35.34,90,10,4.1,12.6,27,-7,2,32,-9,11,24,-12,6,8,Primary,NASDAQ,United States,USD
-192,SECTB SS,Sectra AB,,7543,7423,SMID,Healthcare Services,HIT,,Y,SEK,412.6,99,123,19.0,87.7,65,-9,54,22,-25,37,89,110,35,19,Primary,OMX Stockholm,Sweden,SEK
-193,GETIB SS,Getinge AB,,7479,8245,SMID,MedTech,Cardiovascular,,Y,SEK,289.4,99,26,2.5,14.4,36,24,-17,5,-44,108,11,120,11,-3,Primary,OMX Stockholm,Sweden,SEK
-194,YPSN,Ypsomed Holding AG,,7218,7563,SMID,MedTech,Packaging,,Y,CHF,476.6,99,31,9.6,24.4,47,1,9,81,-9,27,13,13,18,22,Primary,SIX,Switzerland,CHF
-195,HR,Healthcare Realty Trust Inc,,7018,11476,SMID,Real Estate,Healthcare Real Estate,,Y,USD,20.22,92,337,10.1,16.2,25,7,6,-4,-17,16,-5,27,13,3,Primary,NYSE,United States,USD
-196,CTEC LN,ConvaTec Group PLC,,6992,8641,SMID,MedTech,Urology,,Y,GBp,288.19,98,17,3.5,14.8,18,10,-9,5,20,-3,0,43,6,9,Primary,LSE,United Kingdom,USD
-197,COH.AX,Cochlear Limited,,6834,6850,SMID,MedTech,Hearing Aid,,Y,AUD,161.5,58,28,4.5,22.1,-37,-9,-2,48,-4,16,-16,32,-17,-3,Primary,ASX,Australia,AUD
-198,BLCO,Bausch + Lomb Corporation,,6789,11371,SMID,MedTech,Ophthalmology,,Y,USD,18.99,89,16,2.1,12.4,11,-5,6,10,,,,,8,,ADR/Cross-listed,NYSE,Canada,USD
-199,ARE,Alexandria Real Estate Equities Inc,,6703,19446,SMID,Real Estate,Healthcare Real Estate,,Y,USD,38.49,64,,7.0,11.4,-18,-47,-19,-9,-33,28,13,44,-29,-26,Primary,NYSE,United States,USD
-200,LNTH,"Lantheus Holdings, Inc.",,6698,6639,SMID,MedTech,Radiopharmaceuticals,,Y,USD,102.42,92,15,4.2,18.7,54,-26,44,22,76,114,-34,31,23,30,Primary,NASDAQ,United States,USD
-201,CHE,Chemed Corp,,6679,7022,SMID,Healthcare Services,Post-Acute,,Y,USD,515.33,91,19,2.6,15.8,21,-19,-9,15,-3,0,22,56,-3,0,Primary,NYSE,United States,USD
-202,CROX,Crocs Inc,,6610,8110,SMID,Consumer,,,Y,USD,144.56,86,9,2.0,8.6,69,-22,17,-14,-15,105,50,61,12,1,Primary,NASDAQ,United States,USD
-203,TFX,Teleflex Incorporated,,6544,7806,SMID,MedTech,Urology,,Y,USD,165.0,97,15,3.5,16.5,37,-31,-28,0,-24,-20,10,46,-13,-12,Primary,NYSE,United States,USD
-204,HAE,Haemonetics Corporation,,6087,6948,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,133.67,99,21,5.0,19.1,67,3,-9,9,48,-55,3,15,15,20,Primary,NYSE,United States,USD
-205,MMED,MiniMed Group Inc,,5835,5638,SMID,MedTech,Diabetes,,Y,USD,20.73,85,19,1.7,15.2,,,,,,,,,,,Primary,NASDAQ,United States,USD
-206,SBRA,Sabra Health Care REIT Inc,,5745,8120,SMID,Real Estate,Healthcare Real Estate,,Y,USD,21.93,96,35,8.8,20.8,23,17,31,26,0,-16,-11,41,24,20,Primary,NASDAQ,United States,USD
-207,LFST,Lifestance Health Group Inc,,5570,5826,SMID,Healthcare Services,BH - Facilities,,Y,USD,14.69,94,33,3.5,35.6,109,-4,-6,59,-48,,,,27,9,Primary,NASDAQ,United States,USD
-208,CON,Concentra Group Holdings Parent Inc,,5454,7496,SMID,Healthcare Services,Post-Acute,,Y,USD,43.38,96,23,3.2,15.6,122,1,,,,,,,,,Primary,NYSE,United States,USD
-209,LIVN,LivaNova PLC,,5378,5171,SMID,MedTech,Cardiovascular,,Y,USD,97.62,97,21,3.4,19.1,59,33,-10,-7,-36,32,-12,-18,25,4,ADR/Cross-listed,NASDAQ,United Kingdom,USD
-210,WAY,Waystar Holding Corp,,5339,6541,SMID,Healthcare Services,HIT,,Y,USD,27.75,80,15,5.2,14.8,-15,-11,,,,,,,,,Primary,NASDAQ,United States,USD
-211,MMSI,"Merit Medical Systems, Inc.",,5211,5529,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,86.97,92,19,3.4,15.9,-1,-9,27,8,13,12,78,-44,7,7,Primary,NASDAQ,United States,USD
-212,ADPT,Adaptive Biotechnologies Corporation,,5131,5242,SMID,MedTech,Life Science Tools,,Y,USD,31.7,94,,17.6,,95,171,22,-36,-73,-53,98,,89,2,Primary,NASDAQ,United States,USD
-213,DOCS,"Doximity, Inc.",,5120,4416,SMID,Healthcare Services,HIT,,Y,USD,28.7,61,19,6.7,23.5,-35,-17,90,-16,-33,,,,2,-11,Primary,NYSE,United States,USD
-214,RDNT,Radnet Inc,,5101,6525,SMID,Healthcare Services,Imaging,,Y,USD,64.76,79,69,2.7,22.5,-9,2,101,85,-37,54,-4,100,22,18,Primary,NASDAQ,United States,USD
-215,NOVT,Novanta Inc.,,5072,5817,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,134.1,76,31,5.4,28.9,13,-22,-9,24,-23,49,34,40,-7,-5,Primary,NASDAQ,United States,USD
-216,SHC,Sotera Health Company,,4799,6662,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,16.8,85,16,5.4,11.4,-5,29,-19,102,-65,-14,,,2,-5,Primary,NASDAQ,United States,USD
-217,BLLN,"BillionToOne, Inc.",,4714,4293,SMID,MedTech,Diagnostics,,Y,USD,98.67,66,61,9.8,82.7,21,,,,,,,,,,Primary,NASDAQ,United States,USD
-218,OPCH,Option Care Health Inc,,4711,5673,SMID,Healthcare Services,Post-Acute,,Y,USD,31.45,85,15,1.0,13.8,-1,37,-31,12,6,82,5,4,-1,4,Primary,NASDAQ,United States,USD
-219,CIGI,Colliers International Group Inc,,4708,7554,SMID,Real Estate,,,Y,USD,92.13,61,11,1.2,10.4,-37,8,8,38,-38,67,14,42,-8,-8,ADR/Cross-listed,NASDAQ,Canada,USD
-220,AMP IM,Amplifon S.p.A.,,4391,5541,SMID,MedTech,Hearing Aid,,Y,EUR,12.74,89,14,2.1,15.1,-5,-44,-20,14,-41,40,33,84,-25,-21,Primary,Borsa Italiana,Italy,EUR
+1,LLY,Eli Lilly And Co,,1202337,1246955,LC,Biopharma,Large Pharma,,Y,USD,1349.81,91,27,14.4,26.8,26,40,33,61,34,66,31,16,34,39,Primary,NYSE,United States,USD
+2,ABBV,AbbVie Common Stock,,517240,587783,LC,Biopharma,Large Pharma,,Y,USD,292.62,97,18,8.9,18.5,32,33,19,0,24,32,28,1,28,21,Primary,NYSE,United States,USD
+3,ROG.SW,Roche,,379738,407115,LC,Biopharma,Large Pharma,,Y,CHF,410.4,99,19,5.6,14.6,29,33,9,-13,-21,26,2,33,23,5,Primary,SIX,Switzerland,CHF
+4,MRK,Merck & Co Inc,,342324,386577,LC,Biopharma,Large Pharma,,Y,USD,138.86,88,15,5.7,13.1,36,10,-6,1,49,2,-7,22,12,16,Primary,NYSE,United States,USD
+5,NVS,Novartis AG,,288110,327548,LC,Biopharma,Large Pharma,,Y,USD,152.55,89,15,5.7,13.6,14,47,0,16,8,-4,3,27,20,16,ADR/Cross-listed,NYSE,Switzerland,USD
+6,AZN,AstraZeneca PLC,,276794,302953,LC,Biopharma,Large Pharma,,Y,USD,178.47,84,16,4.9,14.2,-2,43,-1,1,19,20,3,36,12,11,ADR/Cross-listed,NYSE,United Kingdom,USD
+7,AMGN,Amgen Inc,,257712,298529,LC,Biopharma,Large Pharma,,Y,USD,476.44,98,19,7.7,16.9,49,30,-7,13,20,1,-2,28,22,20,Primary,NASDAQ,United States,USD
+8,GILD,Gilead Sciences Inc,,202585,220864,LC,Biopharma,Large Pharma,,Y,USD,163.33,91,16,7.1,15.1,36,37,19,-2,24,30,-7,8,31,22,Primary,NASDAQ,United States,USD
+9,NVO,Novo Nordisk A/S,,174401,187020,LC,Biopharma,Large Pharma,,Y,USD,39.61,62,11,3.9,7.2,-18,-39,-16,55,23,64,23,29,-25,-4,ADR/Cross-listed,NYSE,Denmark,DKK
+10,PFE,Pfizer Inc,,152243,201372,LC,Biopharma,Large Pharma,,Y,USD,26.71,85,9,3.2,8.1,14,1,-2,-41,-10,67,3,-7,5,-10,Primary,NYSE,United States,USD
+11,VRTX,Vertex Pharmaceuticals Inc,,133211,133386,LC,Biopharma,Large Pharma,,Y,USD,525.41,92,26,10.3,26.2,16,13,-1,41,32,-7,8,32,9,19,Primary,NASDAQ,United States,USD
+12,SNY,Sanofi SA,,130141,145013,LC,Biopharma,Large Pharma,,Y,USD,54.19,98,10,2.7,9.2,18,5,1,7,0,7,0,20,9,6,ADR/Cross-listed,NASDAQ,France,EUR
+13,BMY,Bristol-Myers Squibb Company,,115552,147781,LC,Biopharma,Large Pharma,,Y,USD,56.53,82,8,3.0,8.1,9,0,16,-26,19,3,0,28,8,2,Primary,NYSE,United States,USD
+14,REGN,Regeneron Pharmaceuticals Inc,,108570,101975,LC,Biopharma,Large Pharma,,Y,USD,1049.51,98,14,6.0,18.1,37,9,-19,22,14,31,29,1,8,11,Primary,NASDAQ,United States,USD
+15,MRNA,Moderna Inc,,101503,100561,LC,Biopharma,Large Pharma,,Y,USD,250.86,89,,39.8,,751,-29,-58,-45,-29,143,434,28,38,0,Primary,NASDAQ,United States,USD
+16,GSK,GSK plc,,99565,126222,LC,Biopharma,Large Pharma,,Y,USD,49.4,80,10,2.9,8.6,4,51,-5,10,-17,27,-18,29,14,7,ADR/Cross-listed,NYSE,United Kingdom,GBP
+17,2359.HK,WUXI Apptech,,78454,71345,LC,Biopharma,,,Y,HKD,202.6,92,18,8.5,16.5,107,77,-27,-2,-39,7,120,100,41,11,ADR/Cross-listed,HKEX,China,CNY
+18,4519,Chugai,,73970,68599,LC,Biopharma,,,Y,JPY,7273.0,68,20,7.8,15.6,-11,22,33,61,-8,-31,65,60,13,17,Primary,TSE,Japan,JPY
+19,ARGX,argenx SE - ADR,,72777,67640,LC,Biopharma,Large Pharma,,Y,USD,1157.28,95,33,11.4,35.6,38,37,62,0,8,19,83,67,46,27,ADR/Cross-listed,NASDAQ,Netherlands,USD
+20,TAK,Takeda Pharmaceutical Co Ltd,,69233,99758,LC,Biopharma,Specialty & Generic Pharma,,Y,USD,21.67,93,41,3.4,11.8,39,20,-3,-9,14,-25,-8,17,18,11,ADR/Cross-listed,NYSE,Japan,JPY
+21,CSL,CSL Ltd,,62587,71970,LC,Biopharma,,,Y,AUD,199.85,95,21,4.6,14.2,19,-37,0,1,0,4,4,51,-9,-6,Primary,ASX,Australia,USD
+22,UCB,UCB SA,,61089,64113,LC,Biopharma,,,Y,EUR,299.0,96,19,7.0,19.1,26,25,146,9,-26,21,21,1,58,26,Primary,Euronext Brussels,Belgium,EUR
+23,BAYN,Bayer AG,,58785,91815,LC,Biopharma,Large Pharma,,Y,EUR,55.84,95,11,1.9,7.5,51,93,-42,-27,6,1,-31,26,20,5,Primary,XETRA,Germany,EUR
+24,SUNPHARMA,Sun Pharmaceutical Industries Ltd,,55007,51743,LC,Biopharma,,,Y,INR,2130.5,98,25,7.8,28.1,25,-8,51,27,20,44,38,1,21,23,Primary,NSE,India,INR
+25,ONC,BeOne Medicines AG,,51691,47971,LC,Biopharma,Biotech,,Y,USD,452.53,99,41,7.3,36.1,49,64,2,-18,-19,5,56,18,37,11,ADR/Cross-listed,NASDAQ,Switzerland,USD
+26,207940,Samsung Biologics Co Ltd,,51541,50568,LC,Biopharma,,,Y,KRW,1426000.0,72,31,12.7,24.5,-16,16,25,-7,-8,9,91,12,9,1,Primary,KRX,South Korea,KRW
+27,GALD.SW,Galderma Group AG,,50004,51881,LC,Biopharma,Specialty & Generic Pharma,,Y,CHF,184.65,93,33,8.8,37.4,14,61,,,,,,,,,Primary,SIX,Switzerland,USD
+28,TEVA,Teva Pharmaceutical Industries Ltd,,47642,60555,LC,Biopharma,Specialty & Generic Pharma,,Y,USD,40.83,92,13,3.5,13.7,31,42,111,14,14,-17,-2,-36,57,37,ADR/Cross-listed,NYSE,Israel,USD
+29,BIIB,Biogen Inc,,45001,51498,LC,Biopharma,Large Pharma,,Y,USD,304.43,98,19,5.0,15.6,73,15,-41,-7,15,-2,-17,-1,6,5,Primary,NASDAQ,United States,USD
+30,600276.SS,Jiangsu Hengrui Pharmaceuticals Co Ltd,,43005,36923,LC,Biopharma,Specialty & Generic Pharma,,Y,CNY,43.22,66,28,7.5,24.9,-27,30,2,18,-24,-45,53,100,0,-3,Primary,SSE,China,CNY
+31,SDZ,Sandoz Group AG,,42541,46474,LC,Biopharma,,,Y,CHF,84.66,97,22,4.0,29.7,48,58,39,,,,,,48,,Primary,SIX,Switzerland,USD
+32,HLN,Haleon plc,,41222,50721,LC,Biopharma,Specialty & Generic Pharma,,Y,USD,9.44,84,16,3.6,13.9,-5,8,18,4,,,,,7,,ADR/Cross-listed,NYSE,United Kingdom,GBP
+33,4578.T,OTSUKA HLDGS CO LTD,,40866,39130,LC,Biopharma,Large Pharma,,Y,JPY,12280.0,90,24,2.4,10.4,40,5,65,25,6,-4,-8,11,34,26,Primary,TSE,Japan,JPY
+34,RVMD,Revolution Medicines Inc,,39954,37514,LC,Biopharma,Biotech,,Y,USD,184.72,82,,189.9,,132,82,53,20,-5,-36,,,89,46,Primary,NASDAQ,United States,USD
+35,RPRX,Royalty Pharma plc,,38737,46780,LC,Biopharma,Biotech,,Y,USD,67.37,91,12,17.9,27.7,77,55,-6,-27,1,-19,,,38,13,Primary,NASDAQ,United Kingdom,USD
+36,INSM,Insmed Inc,,37325,36909,LC,Biopharma,Biotech,,Y,USD,169.85,91,251,24.3,,-2,152,123,55,-27,-18,39,82,78,43,Primary,NASDAQ,United States,USD
+37,DIVISLAB.NS,Divi's Laboratories Limited,,36934,36694,LC,Biopharma,Specialty & Generic Pharma,,Y,INR,12929.0,99,73,28.0,73.3,103,5,57,15,-26,22,110,26,53,25,Primary,NSE,India,INR
+38,068270.KS,"Celltrion, Inc.",,35939,37870,LC,Biopharma,Biotech,,Y,KRW,212000.0,89,27,9.3,24.6,23,1,-2,26,-16,-44,102,-15,10,5,Primary,KRX,South Korea,KRW
+39,4568.T,"Daiichi Sankyo Company, Limited",,34065,32950,LC,Biopharma,Large Pharma,,Y,JPY,3025.0,83,21,2.3,14.2,-7,-22,14,-8,47,-17,48,109,-6,2,Primary,TSE,Japan,JPY
+40,NSIS-B.CO,Novonesis A/S (fka Novozymes),,31685,34552,LC,Biopharma,,,Y,DKK,475.1,98,26,7.4,19.7,17,2,11,9,-34,56,9,14,10,0,Primary,OMX Copenhagen,Denmark,EUR
+41,ROIV,Roivant Sciences Ltd,,31605,27504,LC,Biopharma,Biotech,,Y,USD,43.62,92,,669.5,,101,83,5,41,-21,-1,,,59,30,ADR/Cross-listed,NASDAQ,United Kingdom,USD
+42,4503.T,Astellas Pharma Inc.,,29828,30982,LC,Biopharma,Large Pharma,,Y,JPY,2691.5,89,9,2.1,6.6,33,43,-5,-13,10,20,-13,37,22,12,Primary,TSE,Japan,JPY
+43,2269.HK,WuXi Biologics (Cayman) Inc.,,27574,26029,LC,Biopharma,Biotech,,Y,HKD,52.5,91,24,7.3,19.2,67,79,-41,-51,-35,-9,210,97,25,-10,ADR/Cross-listed,HKEX,China,CNY
+44,3692.HK,Hansoh Pharmaceutical Group Company Limited,,26394,21424,LC,Biopharma,Specialty & Generic Pharma,,Y,HKD,34.12,77,25,9.0,22.7,-4,111,12,7,-21,-49,44,,36,14,ADR/Cross-listed,HKEX,China,CNY
+45,UTHR,United Therapeutics Corp,,23966,21898,SMID,Biopharma,Specialty & Generic Pharma,,Y,USD,562.72,92,18,6.9,16.2,15,38,60,-21,29,42,72,-19,37,21,Primary,NASDAQ,United States,USD
+46,INCY,Incyte Corp,,23429,19611,SMID,Biopharma,Large Pharma,,Y,USD,114.94,87,13,3.3,9.6,16,43,10,-22,9,-16,0,37,22,9,Primary,NASDAQ,United States,USD
+47,ALNY,"Alnylam Pharmaceuticals, Inc.",,23037,22447,SMID,Biopharma,Large Pharma,,Y,USD,172.0,40,16,4.5,21.7,-57,69,23,-19,40,30,13,58,-3,-2,Primary,NASDAQ,United States,USD
+48,VTRS,Viatris Inc,,22448,34021,SMID,Biopharma,Specialty & Generic Pharma,,Y,USD,19.58,92,7,2.3,7.8,62,5,20,2,-14,-26,-7,-27,27,12,Primary,NASDAQ,United States,USD
+49,BNTX,BioNTech SE - ADR,,20657,6365,SMID,Biopharma,Large Pharma,,Y,USD,83.32,67,,2.5,,-12,-16,8,-30,-41,216,141,,-8,-20,ADR/Cross-listed,NASDAQ,Germany,EUR
+50,SMMT,Summit Therapeutics Inc,,18083,17473,SMID,Biopharma,Biotech,,Y,USD,22.61,77,,,,29,-2,584,-39,58,-43,194,39,112,49,Primary,NASDAQ,United States,USD
+51,BBIO,BridgeBio Pharma Inc,,17425,19264,SMID,Biopharma,Biotech,,Y,USD,89.45,96,,20.4,,17,179,-32,430,-54,-77,103,,30,17,Primary,NASDAQ,United States,USD
+52,KYMR,Kymera Therapeutics Inc,,15132,14238,SMID,Biopharma,Biotech,,Y,USD,153.23,84,,139.3,,97,93,58,2,-61,2,,,81,20,Primary,NASDAQ,United States,USD
+53,MDGL,Madrigal Pharmaceuticals Inc,,10595,9988,SMID,Biopharma,Biotech,,Y,USD,456.09,75,56,7.0,,-22,89,33,-20,243,-24,22,-19,25,39,Primary,NASDAQ,United States,USD
+54,RYTM,Rhythm Pharmaceuticals Inc,,8862,8647,SMID,Biopharma,Biotech,,Y,USD,127.55,99,,30.8,,19,91,22,58,192,-66,29,-15,40,60,Primary,NASDAQ,United States,USD
+55,IMVT,Immunovant Inc,,7450,6728,SMID,Biopharma,Biotech,,Y,USD,36.0,79,,,,42,3,-41,137,108,-82,191,,-5,35,Primary,NASDAQ,United States,USD
+56,PCVX,Vaxcyte Inc,,7190,6120,SMID,Biopharma,Biotech,,Y,USD,45.42,50,,,,-2,-44,30,31,102,-10,,,-9,13,Primary,NASDAQ,United States,USD
+57,CYTK,"Cytokinetics, Inc.",,7029,7326,SMID,Biopharma,Biotech,,Y,USD,50.46,57,,64.7,,-21,35,-44,82,1,119,96,68,4,2,Primary,NASDAQ,United States,USD
+58,ARWR,Arrowhead Pharmaceuticals Inc,,6258,6477,SMID,Biopharma,Biotech,,Y,USD,44.27,46,,14.4,,-33,253,-39,-25,-39,-14,21,411,13,-9,Primary,NASDAQ,United States,USD
+59,SRRK,Scholar Rock Holding Corp,,5443,5232,SMID,Biopharma,Biotech,,Y,USD,44.61,72,,9179.0,,1,2,130,108,-64,-49,268,-43,33,12,Primary,NASDAQ,United States,USD
+60,PBLS,"Parabilis Medicines, Inc.",,4785,3955,SMID,Biopharma,Biotech,,Y,USD,38.2,90,,1748.5,,,,,,,,,,,,Primary,NASDAQ,United States,USD
+61,IONS,Ionis Pharmaceuticals Inc,,4492,4724,SMID,Biopharma,Biotech,,Y,USD,26.97,31,,4.9,,-66,126,-31,34,24,-46,-6,12,-19,-4,Primary,NASDAQ,United States,USD
+62,CRSP,Crispr Therapeutics AG,,3900,2408,SMID,Biopharma,Biotech,,Y,USD,40.21,63,,95.6,,-23,33,-37,54,-46,-51,151,113,-14,-13,ADR/Cross-listed,NASDAQ,Switzerland,USD
+63,VIRP.PA,Virbac SA,,3453,3656,SMID,Biopharma,Specialty & Generic Pharma,,Y,EUR,384.5,98,16,2.3,11.7,8,13,-12,58,-46,79,1,108,3,-1,Primary,Euronext Paris,France,EUR
+64,KARD,"Kardigan, Inc.",,1276,817,SMID,Biopharma,Biotech,,Y,USD,13.63,50,,,,,,,,,,,,,,Primary,NASDAQ,United States,USD
+65,VETO.PA,Vetoquinol SA,,1121,882,SMID,Biopharma,Specialty & Generic Pharma,,Y,EUR,90.0,97,15,1.6,7.7,9,13,-26,18,-33,59,31,28,-3,-6,Primary,Euronext Paris,France,EUR
+66,AAPL,Apple Inc.,,5023340,5061097,LC,Tech,,,Y,USD,345.67,96,33,10.6,29.5,28,9,31,49,-26,35,82,89,22,15,Primary,NASDAQ,United States,USD
+67,MSFT,Microsoft Corporation,,3465285,3534707,LC,Tech,,,Y,USD,466.63,83,19,10.2,17.2,-3,16,13,58,-28,52,43,58,8,8,Primary,NASDAQ,United States,USD
+68,NVDA,NVIDIA Corporation,,3403920,3365902,LC,Tech,,,Y,USD,141.83,58,9,9.3,13.8,-24,39,171,239,-50,125,122,77,43,37,Primary,NASDAQ,United States,USD
+69,AMZN,"Amazon.com, Inc.",,2965070,3155685,LC,Tech,,,Y,USD,274.21,95,25,4.0,17.2,19,5,44,81,-50,2,76,23,21,10,Primary,NASDAQ,United States,USD
+70,TSLA,"Tesla, Inc.",,1555489,1526487,LC,Tech,,,Y,USD,393.52,80,182,14.7,149.2,-12,11,63,102,-65,50,743,26,16,2,Primary,NASDAQ,United States,USD
+71,V,Visa Inc,,834106,842978,LC,Financials,,,Y,USD,447.41,100,26,18.4,26.5,29,12,22,26,-3,0,17,43,21,16,Primary,NYSE,United States,USD
+72,JNJ,Johnson & Johnson,,620508,647931,LC,MedTech,Diversified MedTech,,Y,USD,257.76,89,23,6.5,18.8,27,47,-5,-9,6,11,11,16,22,12,Primary,NYSE,United States,USD
+73,MA,Mastercard Inc,,597183,610657,LC,Financials,,,Y,USD,685.49,100,30,16.8,26.5,21,9,24,23,-3,1,20,59,18,14,Primary,NYSE,United States,USD
+74,UNH,UnitedHealth Group Inc,,313922,359704,LC,Healthcare Services,Mgd Care,,Y,USD,350.35,76,15,0.8,12.4,9,-33,-2,1,7,45,21,20,-10,-5,Primary,NYSE,United States,USD
+75,TMO,Thermo Fisher Scientific Inc,,269836,305145,LC,MedTech,Life Science Tools,,Y,USD,728.27,100,26,6.4,25.2,26,12,-2,-3,-17,44,44,46,12,3,Primary,NYSE,United States,USD
+76,NFLX,Netflix Inc,,269334,278641,LC,Tech,,,Y,USD,65.59,60,17,5.6,17.5,-30,5,83,65,-51,11,67,21,10,1,Primary,NASDAQ,United States,USD
+77,CRWD,"CrowdStrike Holdings, Inc.",,267584,263041,LC,Tech,,,Y,USD,259.64,90,156,45.8,1371.0,122,37,34,142,-49,-3,325,,60,37,Primary,NASDAQ,United States,USD
+78,LIN,Linde plc,,233329,256084,LC,Materials,,,Y,USD,508.25,93,26,7.1,18.5,21,3,3,28,-4,33,26,39,9,10,ADR/Cross-listed,NASDAQ,United Kingdom,USD
+79,WELL,Welltower Inc,,195734,214649,LC,Real Estate,Healthcare Real Estate,,Y,USD,266.81,100,90,15.6,58.1,46,50,43,42,-21,37,-17,23,46,29,Primary,NYSE,United States,USD
+80,ABT,Abbott Laboratories,,187102,214242,LC,MedTech,Diversified MedTech,,Y,USD,108.03,83,18,4.4,18.7,-12,13,5,2,-21,31,28,22,2,-3,Primary,NYSE,United States,USD
+81,ADI,Analog Devices Inc,,173435,180028,LC,Tech,,,Y,USD,359.32,81,18,11.9,22.9,34,30,9,23,-5,21,27,41,24,18,Primary,NASDAQ,United States,USD
+82,DHR,Danaher Corp,,168489,190589,LC,MedTech,Life Science Tools,,Y,USD,239.49,99,26,7.4,23.1,5,0,0,-1,-19,49,45,50,2,-3,Primary,NYSE,United States,USD
+83,ISRG,Intuitive Surgical Inc,,151927,147885,LC,MedTech,Surgery,Surgical Robotics,Y,USD,438.28,73,35,12.8,33.1,-23,9,55,27,-26,32,38,23,9,4,Primary,NASDAQ,United States,USD
+84,SPGI,S&P Global Inc,,136296,147438,LC,Financials,,,Y,USD,470.15,90,23,9.0,17.5,-4,6,14,33,-28,45,21,62,5,2,Primary,NYSE,United States,USD
+85,SPOT,Spotify Technology SA,,127755,120649,LC,Tech,,,Y,USD,621.6,95,36,6.0,40.7,7,30,138,138,-66,-26,110,32,49,21,ADR/Cross-listed,NYSE,Luxembourg,EUR
+86,MCK,McKesson Corp,,126178,130852,LC,Healthcare Services,Distributors,,Y,USD,1092.86,97,21,0.3,17.9,34,45,24,24,52,44,27,27,35,36,Primary,NYSE,United States,USD
+87,MDT,Medtronic plc,,115600,135229,LC,MedTech,Diversified MedTech,,Y,USD,94.26,89,15,3.6,13.2,1,24,0,10,-23,-10,6,27,8,1,ADR/Cross-listed,NYSE,Ireland,USD
+88,SYK,Stryker Corp,,113819,125981,LC,MedTech,Orthopedics,,Y,USD,298.98,77,18,4.8,16.8,-14,-1,21,24,-7,10,18,35,1,3,Primary,NYSE,United States,USD
+89,HCA,HCA Healthcare Inc,,107678,159085,LC,Healthcare Services,Hospitals,,Y,USD,515.47,93,16,2.0,10.1,11,57,12,14,-6,58,12,20,25,16,Primary,NYSE,United States,USD
+90,CVS,CVS Health Corp,,102908,163318,LC,Healthcare Services,Mgd Care,,Y,USD,80.43,73,9,0.4,9.4,4,84,-41,-13,-8,55,-5,17,5,-1,Primary,NYSE,United States,USD
+91,UPS,United Parcel Service Inc,,98030,121713,LC,Industrials,,,Y,USD,115.13,94,14,1.3,10.0,23,-16,-16,-6,-16,30,49,24,-5,-7,Primary,NYSE,United States,USD
+92,KKR,KKR & Co Inc,,86466,93627,LC,Financials,,,Y,USD,94.18,69,13,3.9,,-26,-13,80,80,-37,86,41,52,5,5,Primary,NYSE,United States,USD
+93,ELV,Elevance Health Inc,,83728,76639,LC,Healthcare Services,Mgd Care,,Y,USD,387.53,86,13,0.4,8.8,13,-3,-21,-7,12,46,8,16,-4,-2,Primary,NYSE,United States,USD
+94,MCO,Moody's Corp,,83712,89709,LC,Financials,,,Y,USD,485.5,89,26,11.0,22.2,-4,9,22,42,-28,36,23,71,9,5,Primary,NYSE,United States,USD
+95,CP,Canadian Pacific Kansas City Ltd,,81128,98872,LC,Industrials,,,Y,USD,93.21,96,22,8.9,16.8,27,3,-8,7,5,5,37,45,6,6,ADR/Cross-listed,NYSE,Canada,CAD
+96,CNI,Canadian National Railway Co,,73973,90089,LC,Industrials,,,Y,USD,123.35,94,19,7.0,13.8,28,0,-18,8,-1,14,24,24,2,2,ADR/Cross-listed,NYSE,Canada,CAD
+97,CI,Cigna Group,,69752,93599,LC,Healthcare Services,Mgd Care,,Y,USD,264.71,83,8,0.3,7.3,-2,2,-6,-8,47,12,2,8,-2,5,Primary,NYSE,United States,USD
+98,COR,Cencora Inc,,69161,77742,LC,Healthcare Services,Distributors,,Y,USD,363.28,96,17,0.2,13.6,8,51,10,25,26,44,23,24,22,24,Primary,NYSE,United States,USD
+99,HOOD,Robinhood Markets Inc,,69014,66737,LC,Financials,,,Y,USD,76.64,60,24,13.1,,-32,204,192,57,-54,,,,81,32,Primary,NASDAQ,United States,USD
+100,BSX,Boston Scientific Corp,,68198,79542,LC,MedTech,Cardiovascular,,Y,USD,47.05,47,15,3.8,14.3,-51,7,55,25,9,18,-20,28,-6,2,Primary,NYSE,United States,USD
+101,CAH,Cardinal Health Inc,,64452,68003,LC,Healthcare Services,Distributors,,Y,USD,278.85,97,19,0.3,15.5,37,76,19,34,54,0,10,18,42,43,Primary,NYSE,United States,USD
+102,EW,Edwards Lifesciences Corp,,61019,57079,LC,MedTech,Cardiovascular,,Y,USD,106.12,97,31,8.6,27.2,24,15,-3,2,-42,42,17,52,12,-4,Primary,NYSE,United States,USD
+103,LONN CH,Lonza Group AG,,57994,62268,LC,MedTech,Life Science Tools,CDMO,Y,CHF,715.0,99,31,7.8,22.4,34,1,53,-21,-40,35,62,40,28,0,Primary,SIX,Switzerland,CHF
+104,BDX,Becton Dickinson and Co,,57692,73841,LC,MedTech,Hospital Supply & Equipment,,Y,USD,212.41,95,15,3.8,13.5,43,-13,-5,-3,5,2,-7,22,6,4,Primary,NYSE,United States,USD
+105,IDXX,IDEXX Laboratories Inc,,57683,58458,LC,Healthcare Services,Animal Health,,Y,USD,732.14,100,43,12.5,34.9,8,64,-26,36,-38,32,91,40,10,3,Primary,NASDAQ,United States,USD
+106,MDLN,Medline Inc,,55135,64162,LC,Healthcare Services,Distributors,,Y,USD,42.1,83,27,2.1,23.8,0,,,,,,,,,,Primary,NASDAQ,United States,USD
+107,SHL GY,Siemens Healthineers AG,,55083,68151,LC,MedTech,Hospital Supply & Equipment,,Y,EUR,46.03,97,18,2.7,15.6,5,-11,-1,15,-28,59,0,20,-3,-5,Primary,XETRA,Germany,EUR
+108,HUM,Humana Inc,,52258,40524,LC,Healthcare Services,Mgd Care,,Y,USD,435.11,94,21,0.3,13.3,72,2,-44,-10,11,14,13,29,0,0,Primary,NYSE,United States,USD
+109,A,"Agilent Technologies, Inc.",,52241,54249,LC,MedTech,Life Science Tools,,Y,USD,185.35,98,25,7.2,24.1,37,2,-3,-6,-6,36,40,28,11,4,Primary,NYSE,United States,USD
+110,7741.T,Hoya Corporation,,50912,47700,LC,MedTech,Ophthalmology,,Y,JPY,24925.0,82,36,7.7,18.8,7,21,13,40,-25,21,38,60,14,9,Primary,TSE,Japan,JPY
+111,VTR,Ventas Inc,,49249,61714,LC,Real Estate,Healthcare Real Estate,,Y,USD,93.13,92,148,9.2,25.0,23,35,22,15,-9,8,-10,3,27,17,Primary,NYSE,United States,USD
+112,WAT,Waters Corp,,47779,52701,LC,MedTech,Life Science Tools,,Y,USD,486.12,99,29,9.4,30.0,28,2,13,-4,-8,51,6,24,14,6,Primary,NYSE,United States,USD
+113,IQV,IQVIA Holdings Inc.,,45595,59487,LC,Healthcare Services,CRO / Health Data,,Y,USD,276.67,97,20,3.4,19.1,23,15,-15,13,-27,57,16,33,6,0,Primary,NYSE,United States,USD
+114,NTRA,"Natera, Inc.",,45515,44657,LC,MedTech,Diagnostics,,Y,USD,313.89,72,,15.4,,37,45,153,56,-57,-6,195,141,73,27,Primary,NASDAQ,United States,USD
+115,VEEV,Veeva Systems Inc.,,44935,37356,LC,Healthcare Services,HIT,,Y,USD,274.38,84,27,10.4,32.8,23,6,9,19,-37,-6,94,57,13,1,Primary,NYSE,United States,USD
+116,ALC,Alcon Inc.,,37870,41402,LC,MedTech,Ophthalmology,,Y,USD,78.83,90,20,3.8,17.3,1,-7,9,14,-21,32,17,,1,-2,ADR/Cross-listed,NYSE,Switzerland,USD
+117,GEHC,GE HealthCare Technologies Inc.,,36004,43585,LC,MedTech,Hospital Supply & Equipment,,Y,USD,79.63,89,14,2.0,12.1,-3,5,1,33,,,,,1,,Primary,NASDAQ,United States,USD
+118,ILMN,"Illumina, Inc.",,35192,36168,LC,MedTech,Diagnostics,NextGen Sequencing,Y,USD,232.75,75,38,8.0,31.7,77,-2,-1,-31,-47,3,12,11,20,-9,Primary,NASDAQ,United States,USD
+119,ZTS,Zoetis Inc.,,34273,41997,LC,Healthcare Services,Animal Health,,Y,USD,84.35,64,13,4.4,10.4,-31,-22,-17,36,-40,48,26,56,-23,-18,Primary,NYSE,United States,USD
+120,RMD,Resmed Inc,,34209,33809,LC,MedTech,Sleep,,Y,USD,243.21,88,18,5.9,15.9,2,6,34,-17,-19,23,38,38,13,0,Primary,NYSE,United States,USD
+121,MTD,Mettler-Toledo International Inc,,33665,35636,LC,MedTech,Life Science Tools,,Y,USD,1692.52,94,32,8.5,28.5,21,14,1,-16,-15,49,44,40,12,1,ADR/Cross-listed,NYSE,Switzerland,USD
+122,CNC,Centene Corp,,31858,23814,LC,Healthcare Services,Mgd Care,,Y,USD,64.35,82,12,0.1,5.1,56,-32,-18,-10,0,37,-5,9,-4,-5,Primary,NYSE,United States,USD
+123,FRE,Fresenius SE & Co KGaA,,31457,42307,LC,Healthcare Services,Biosim,,Y,EUR,52.12,95,14,1.7,12.7,9,49,19,11,-24,-5,-23,20,24,11,Primary,XETRA,Germany,EUR
+124,LH,Labcorp Holdings Inc,,30959,37545,LC,Healthcare Services,Labs,,Y,USD,381.27,98,19,2.6,16.0,53,11,2,14,-24,54,20,34,21,9,Primary,NYSE,United States,USD
+125,DXCM,"DexCom, Inc.",,30440,30015,LC,MedTech,Diabetes,,Y,USD,81.62,88,26,5.9,20.0,23,-15,-37,10,-16,45,69,83,-13,-11,Primary,NASDAQ,United States,USD
+126,DGX,Quest Diagnostics Inc,,29838,35438,LC,Healthcare Services,Labs,,Y,USD,271.21,99,23,3.0,15.1,59,17,12,-10,-8,48,14,31,28,12,Primary,NYSE,United States,USD
+127,VLTO,Veralto Corp,,28606,29946,LC,Industrials,,,Y,USD,117.65,96,24,5.2,22.2,18,-2,24,,,,,,13,,Primary,NYSE,United States,USD
+128,PHG,Koninklijke Philips N.V.,,28546,34320,LC,MedTech,Sleep,,Y,USD,29.2,87,15,1.8,14.5,12,11,9,56,-58,-31,11,42,11,-2,ADR/Cross-listed,NYSE,Netherlands,EUR
+129,COIN,Coinbase Global Inc,,26932,24997,LC,Financials,,,Y,USD,101.72,39,41,4.6,92.1,-55,-9,43,391,-86,,,,-17,-18,Primary,NASDAQ,United States,USD
+130,WST,West Pharmaceutical Services Inc,,26719,26569,LC,MedTech,Packaging,,Y,USD,383.56,88,37,7.8,27.4,40,-16,-7,50,-50,66,89,54,3,-3,Primary,NYSE,United States,USD
+131,4543.T,Terumo Corporation,,25324,25358,LC,MedTech,Cardiovascular,,Y,JPY,2777.5,100,27,3.4,16.6,24,-25,34,25,-22,13,12,26,8,4,Primary,TSE,Japan,JPY
+132,THC,Tenet Healthcare Corp,,24728,35297,SMID,Healthcare Services,Hospitals,,Y,USD,310.7,99,15,1.6,6.9,56,57,67,55,-40,105,5,122,60,31,Primary,NYSE,United States,USD
+133,STE,STERIS plc,,24510,26028,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,252.4,94,20,4.2,15.5,1,24,-6,20,-23,29,25,44,6,2,Primary,NYSE,United States,USD
+134,GH,"Guardant Health, Inc.",,23879,24543,SMID,MedTech,Diagnostics,,Y,USD,176.5,92,,19.2,,73,234,13,-1,-73,-22,65,108,83,13,Primary,NASDAQ,United States,USD
+135,AFRM,Affirm Holdings Inc,,23331,31620,SMID,Financials,,,Y,USD,68.82,76,14,6.9,36.0,-8,22,24,408,-90,,,,12,-7,Primary,NASDAQ,United States,USD
+136,STMN.SW,Straumann Holding AG,,21980,22050,SMID,MedTech,Dental,,Y,CHF,118.7,100,30,7.2,25.3,28,-17,-15,29,-45,89,9,55,-4,-9,Primary,SIX,Switzerland,CHF
+137,SOON,Sonova Holding AG,,21878,23130,SMID,MedTech,Hearing Aid,,Y,CHF,316.4,99,25,5.4,22.3,57,-29,10,28,-38,57,5,40,6,0,Primary,SIX,Switzerland,CHF
+138,ZBH,"Zimmer Biomet Holdings, Inc",,20180,27411,SMID,MedTech,Orthopedics,,Y,USD,106.63,95,12,3.2,10.8,20,-14,-12,-4,4,-17,4,45,-3,-2,Primary,NYSE,United States,USD
+139,TPL,Texas Pacific Land Corp,,19256,18904,SMID,Energy,,,Y,USD,279.17,51,4,19.5,23.4,-2,-22,115,-32,91,73,-3,45,17,17,Primary,NYSE,United States,USD
+140,MEDP,"Medpace Holdings, Inc.",,18207,17673,SMID,Healthcare Services,CRO,,Y,USD,650.9,94,33,6.2,27.9,16,69,8,44,-2,56,66,59,28,24,Primary,NASDAQ,United States,USD
+141,SRT.DE,Sartorius AG,,17944,21887,SMID,MedTech,Life Science Tools,Bioprocessing,Y,EUR,242.5,98,37,5.6,20.9,28,11,-35,-20,-33,45,97,83,-2,-13,Primary,XETRA,Germany,EUR
+142,RVTY,"Revvity, Inc.",,17700,19873,SMID,MedTech,Life Science Tools,,Y,USD,158.55,92,27,6.8,22.0,64,-13,2,-22,-30,40,48,24,14,-4,Primary,NYSE,United States,USD
+143,CRL,Charles River Lbrtrs ntrntl Inc,,17264,19915,SMID,Healthcare Services,CRO,,Y,USD,360.28,95,28,5.0,21.9,81,8,-22,8,-42,51,64,35,15,0,Primary,NYSE,United States,USD
+144,ERF FP,Eurofins Scientific SE,,17246,21376,SMID,MedTech,Diagnostics,,Y,EUR,94.14,99,20,2.7,13.0,53,28,-15,-11,-38,60,39,53,18,-2,ADR/Cross-listed,Euronext Paris,Luxembourg,EUR
+145,GKOS,Glaukos Corporation,,16529,16297,SMID,MedTech,Ophthalmology,,Y,USD,279.22,99,198,23.6,,147,-25,89,82,-2,-41,38,-3,50,43,Primary,NYSE,United States,USD
+146,ICLR,ICON PLC,,16121,18822,SMID,Healthcare Services,CRO,,Y,USD,215.32,98,19,2.3,17.7,18,-13,-26,46,-37,59,13,33,-8,-7,ADR/Cross-listed,NASDAQ,Ireland,USD
+147,OHI,Omega Healthcare Investors Inc,,15679,19513,SMID,Real Estate,Healthcare Real Estate,,Y,USD,49.27,94,24,15.5,17.4,18,26,34,20,3,-12,-7,29,25,21,Primary,NYSE,United States,USD
+148,COLOB DC,Coloplast A/S,,15570,18578,SMID,MedTech,Urology,,Y,DKK,482.5,83,18,4.5,15.4,-7,-28,4,-2,-28,26,15,40,-11,-13,Primary,OMX Copenhagen,Denmark,DKK
+149,AHR,American Healthcare REIT Inc,,15388,16684,SMID,Real Estate,Healthcare Real Estate,,Y,USD,66.31,100,74,6.2,33.6,43,70,,,,,,,,,Primary,NYSE,United States,USD
+150,SOLV,Solventum Corporation,,15335,20178,SMID,MedTech,Diversified MedTech,,Y,USD,90.23,96,12,2.5,20.1,14,20,,,,,,,,,Primary,NYSE,United States,USD
+151,DOC,Healthpeak Properties Inc,,15239,24366,SMID,Real Estate,Healthcare Real Estate,,Y,USD,20.99,91,150,8.0,15.3,39,-15,9,-16,-28,24,-8,29,9,-4,Primary,NYSE,United States,USD
+152,RDOR3,Rede D'Or Sao Luiz SA,,14061,16438,SMID,Healthcare Services,Ex-US Facilities,,Y,BRL,36.64,79,13,1.6,7.0,-8,77,-9,-1,-33,-33,,,15,0,Primary,B3,Brazil,BRL
+153,BTSG,Brightspring Health Services Inc,,13776,15437,SMID,Healthcare Services,Post-Acute,,Y,USD,69.23,94,28,1.0,22.2,85,120,,,,,,,,,Primary,NASDAQ,United States,USD
+154,BAX,Baxter International Inc.,,13674,20506,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,26.43,88,13,1.8,11.2,39,-33,-22,-22,-40,8,-3,28,-10,-19,Primary,NYSE,United States,USD
+155,FICO,Fair Isaac Corp,,13581,18653,SMID,Tech,,,Y,USD,635.17,36,13,7.4,14.2,-62,-15,71,94,38,-15,36,100,-18,8,Primary,NYSE,United States,USD
+156,ELAN,Elanco Animal Health Incorporated,,13465,17016,SMID,MedTech,Life Science Tools,,Y,USD,26.94,93,21,3.3,15.9,19,87,-19,22,-57,-7,4,-7,22,-1,Primary,NYSE,United States,USD
+157,SNN,Smith & Nephew PLC,,13448,16479,SMID,MedTech,Orthopedics,,Y,USD,32.4,87,14,2.6,11.9,1,37,-7,4,-20,-16,-10,31,9,2,ADR/Cross-listed,NYSE,United Kingdom,USD
+158,TEM,"Tempus AI, Inc.",,13311,14106,SMID,MedTech,Diagnostics,,Y,USD,66.57,75,7158,9.3,,13,75,,,,,,,,,Primary,NASDAQ,United States,USD
+159,7733.T,Olympus Corporation,,13121,14226,SMID,MedTech,Hospital Supply & Equipment,Endoscopy,Y,JPY,1997.5,90,16,2.2,9.5,3,-15,17,-13,-11,18,34,101,1,-4,Primary,TSE,Japan,JPY
+160,PEN,"Penumbra, Inc.",,12898,12433,SMID,MedTech,Cardiovascular,Peripheral,Y,USD,327.23,90,54,8.0,59.4,5,31,-6,13,-23,64,7,34,8,3,Primary,NYSE,United States,USD
+161,JAN,Janus Living Inc,,12496,12158,SMID,Real Estate,Healthcare Real Estate,Senior Housing REIT,Y,USD,36.66,100,361,14.5,56.1,,,,,,,,,,,Primary,NYSE,United States,USD
+162,EHC,Encompass Health Corp,,12454,15181,SMID,Healthcare Services,Post-Acute,,Y,USD,126.92,88,18,2.4,10.0,20,16,39,13,17,-20,21,14,25,21,Primary,NYSE,United States,USD
+163,BIM,bioMerieux SA,,12170,11917,SMID,MedTech,Diagnostics,,Y,EUR,96.5,83,21,2.8,10.6,-11,7,4,4,-21,9,46,39,-1,-4,Primary,Euronext Paris,France,EUR
+164,MOH,Molina Healthcare Inc,,11947,7318,SMID,Healthcare Services,Mgd Care,,Y,USD,228.87,93,24,0.2,20.8,32,-40,-19,9,4,50,57,17,-14,-6,Primary,NYSE,United States,USD
+165,ENSG,Ensign Group Inc,,11769,13665,SMID,Healthcare Services,Post-Acute,,Y,USD,201.73,93,23,2.4,22.0,16,31,19,19,13,15,61,26,21,20,Primary,NASDAQ,United States,USD
+166,RGEN,Repligen Corporation,,11715,11544,SMID,MedTech,Life Science Tools,Bioprocessing,Y,USD,183.26,92,69,14.3,80.4,12,14,-20,6,-36,38,107,75,0,-7,Primary,NASDAQ,United States,USD
+167,TECH,Bio-Techne Corporation,,11466,11400,SMID,MedTech,Life Science Tools,,Y,USD,72.99,100,32,9.3,35.0,,,,,,,,,,,Primary,NASDAQ,United States,USD
+168,UHS,Universal Health Services Inc,,11418,17426,SMID,Healthcare Services,BH - Facilities,,Y,USD,198.05,81,9,0.9,6.6,-9,22,18,9,9,-5,-4,24,9,10,Primary,NYSE,United States,USD
+169,FMS,Fresenius Medical Care AG,,11232,21737,SMID,Healthcare Services,Dialysis,,Y,USD,21.64,82,8,1.0,7.5,-5,8,12,31,-48,-20,15,16,4,-5,ADR/Cross-listed,NYSE,Germany,EUR
+170,COO,"The Cooper Companies, Inc.",,11060,14010,SMID,MedTech,Ophthalmology,,Y,USD,59.07,69,12,3.3,14.4,-28,-11,-3,14,-21,15,13,26,-14,-10,Primary,NASDAQ,United States,USD
+171,HNGE,Hinge Health Inc,,10668,10407,SMID,Healthcare Services,Benefits,,Y,USD,131.26,98,40,13.0,68.0,183,,,,,,,,,,Primary,NYSE,United States,USD
+172,GMED,Globus Medical Inc,,10622,10212,SMID,MedTech,Orthopedics,,Y,USD,80.18,79,15,3.3,10.0,-8,6,55,-28,3,11,11,36,14,2,Primary,NYSE,United States,USD
+173,DVA,Davita Inc,,10389,23215,SMID,Healthcare Services,Dialysis,,Y,USD,165.17,67,10,1.6,8.2,45,-24,43,40,-34,-3,56,46,17,8,Primary,NYSE,United States,USD
+174,ALGN,"Align Technology, Inc.",,10378,9379,SMID,MedTech,Dental,,Y,USD,147.23,73,12,2.3,9.7,-6,-25,-24,30,-68,23,92,33,-18,-26,Primary,NASDAQ,United States,USD
+175,SCI,Service Corporation International,,10304,15305,SMID,Healthcare Services,Deathcare,,Y,USD,75.82,83,18,3.5,11.4,-1,-1,18,1,-1,47,9,16,5,3,Primary,NYSE,United States,USD
+176,CTRE,Caretrust REIT Inc,,10270,11861,SMID,Real Estate,Healthcare Real Estate,,Y,USD,39.86,91,21,19.3,22.5,14,39,26,27,-14,8,14,16,26,18,Primary,NYSE,United States,USD
+177,QGEN,Qiagen N.V.,,10081,10897,SMID,MedTech,Diagnostics,,Y,USD,48.82,84,18,5.2,14.5,10,2,2,-13,-10,5,56,-2,5,-2,ADR/Cross-listed,NYSE,Netherlands,USD
+178,PODD,Insulet Corporation,,9982,10436,SMID,MedTech,Diabetes,,Y,USD,143.9,48,18,3.3,15.1,-49,9,20,-26,11,4,49,116,-13,-12,Primary,NASDAQ,United States,USD
+179,HSIC,"Henry Schein, Inc.",,9565,13272,SMID,MedTech,Dental,,Y,USD,86.53,94,14,1.0,12.1,14,9,-9,-5,3,16,0,8,5,3,Primary,NASDAQ,United States,USD
+180,AVTR,"Avantor, Inc.",,9554,12774,SMID,MedTech,Life Science Tools,Lab Products / Chemicals,Y,USD,14.1,81,16,1.9,13.5,23,-46,-8,8,-50,50,55,,-15,-19,Primary,NYSE,United States,USD
+181,BIO,"Bio-Rad Laboratories, Inc. Class A Common Stock",,9499,9198,SMID,MedTech,Life Science Tools,,Y,USD,353.23,89,35,3.5,22.4,17,-8,2,-23,-44,30,58,59,3,-14,Primary,NYSE,United States,USD
+182,TXG,"10x Genomics, Inc.",,9315,8815,SMID,MedTech,Diagnostics,NextGen Sequencing,Y,USD,70.82,69,817,14.3,,334,14,-74,54,-76,5,86,,8,-13,Primary,NASDAQ,United States,USD
+183,7701.T,Shimadzu Corporation,,9289,9194,SMID,MedTech,Life Science Tools,Analytical Instruments,Y,JPY,5204.0,99,24,2.5,14.8,27,-5,15,7,-22,22,18,60,12,3,Primary,TSE,Japan,JPY
+184,FIVE,Five Below Inc,,9143,10494,SMID,Consumer,,,Y,USD,171.35,65,15,1.9,11.9,-9,79,-51,21,-15,18,37,25,-5,-2,Primary,NASDAQ,United States,USD
+185,BRKR,Bruker Corp,,9011,10628,SMID,MedTech,Life Science Tools,,Y,USD,59.0,86,24,3.0,19.3,26,-19,-20,8,-18,55,7,72,-7,-6,Primary,NASDAQ,United States,USD
+186,ATR,Aptargroup Inc,,8649,9855,SMID,MedTech,Packaging,,Y,USD,136.44,92,22,2.5,12.3,14,-21,29,14,-9,-10,20,24,4,5,Primary,NYSE,United States,USD
+187,6869.T,Sysmex Corporation,,8367,8355,SMID,MedTech,Diagnostics,,Y,JPY,2248.5,99,21,2.5,11.5,49,-46,13,-1,-48,26,68,43,-3,-14,Primary,TSE,Japan,JPY
+188,TWST,Twist Bioscience Corporation,,8327,7855,SMID,MedTech,Life Science Tools,,Y,USD,122.13,56,1869,17.1,,285,-32,26,55,-69,-45,573,-9,49,8,Primary,NASDAQ,United States,USD
+189,PACS,PACS Group Inc,,8228,11554,SMID,Healthcare Services,Post-Acute,,Y,USD,51.84,99,18,2.0,23.2,35,193,,,,,,,,,Primary,NYSE,United States,USD
+190,OSCR,Oscar Health Inc,,8078,1071,SMID,Healthcare Services,Mgd Care,,Y,USD,26.0,68,10,0.1,1.1,81,7,47,272,-69,,,,41,27,Primary,NYSE,United States,USD
+191,SECTB SS,Sectra AB,,7727,7607,SMID,Healthcare Services,HIT,,Y,SEK,420.6,99,125,19.4,89.5,69,-9,54,22,-25,37,89,110,35,18,Primary,OMX Stockholm,Sweden,SEK
+192,GETIB SS,Getinge AB,,7726,8496,SMID,MedTech,Cardiovascular,,Y,SEK,297.5,100,27,2.6,14.7,39,24,-17,5,-44,108,11,120,12,-3,Primary,OMX Stockholm,Sweden,SEK
+193,DBX,"Dropbox, Inc.",,7720,10534,SMID,Tech,,,Y,USD,35.86,91,11,4.2,12.7,29,-7,2,32,-9,11,24,-12,6,7,Primary,NASDAQ,United States,USD
+194,YPSN,Ypsomed Holding AG,,7356,7704,SMID,MedTech,Packaging,,Y,CHF,481.8,99,32,9.7,24.7,49,1,9,81,-9,27,13,13,18,22,Primary,SIX,Switzerland,CHF
+195,HR,Healthcare Realty Trust Inc,,7289,11747,SMID,Real Estate,Healthcare Real Estate,,Y,USD,21.0,95,350,10.3,16.6,30,7,6,-4,-17,16,-5,27,14,4,Primary,NYSE,United States,USD
+196,CTEC LN,ConvaTec Group PLC,,7188,8837,SMID,MedTech,Urology,,Y,GBp,296.4,100,17,3.5,15.2,22,10,-9,5,20,-3,0,43,7,10,Primary,LSE,United Kingdom,USD
+197,BLCO,Bausch + Lomb Corporation,,7025,11607,SMID,MedTech,Ophthalmology,,Y,USD,19.65,92,17,2.1,12.7,15,-5,6,10,,,,,8,,ADR/Cross-listed,NYSE,Canada,USD
+198,COH.AX,Cochlear Limited,,7019,7035,SMID,MedTech,Hearing Aid,,Y,AUD,164.47,59,29,4.6,22.5,-35,-9,-2,48,-4,16,-16,32,-16,-4,Primary,ASX,Australia,AUD
+199,ARE,Alexandria Real Estate Equities Inc,,6994,19736,SMID,Real Estate,Healthcare Real Estate,,Y,USD,40.16,67,,7.2,11.6,-14,-47,-19,-9,-33,28,13,44,-28,-25,Primary,NYSE,United States,USD
+200,LNTH,"Lantheus Holdings, Inc.",,6700,6641,SMID,MedTech,Radiopharmaceuticals,,Y,USD,102.45,92,15,4.3,18.7,54,-26,44,22,76,114,-34,31,20,28,Primary,NASDAQ,United States,USD
+201,TFX,Teleflex Incorporated,,6527,7789,SMID,MedTech,Urology,,Y,USD,164.58,96,15,3.5,16.5,36,-31,-28,0,-24,-20,10,46,-12,-12,Primary,NYSE,United States,USD
+202,CHE,Chemed Corp,,6523,6867,SMID,Healthcare Services,Post-Acute,,Y,USD,503.35,89,18,2.6,15.5,18,-19,-9,15,-3,0,22,56,-5,0,Primary,NYSE,United States,USD
+203,CROX,Crocs Inc,,6498,7998,SMID,Consumer,,,Y,USD,142.12,85,9,2.0,8.4,66,-22,17,-14,-15,105,50,61,13,3,Primary,NASDAQ,United States,USD
+204,HAE,Haemonetics Corporation,,6132,6992,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,134.65,99,21,5.1,19.2,68,3,-9,9,48,-55,3,15,15,20,Primary,NYSE,United States,USD
+205,SBRA,Sabra Health Care REIT Inc,,5933,8309,SMID,Real Estate,Healthcare Real Estate,,Y,USD,22.65,99,36,9.0,21.3,27,17,31,26,0,-16,-11,41,24,20,Primary,NASDAQ,United States,USD
+206,MMED,MiniMed Group Inc,,5821,5624,SMID,MedTech,Diabetes,,Y,USD,20.68,85,19,1.7,15.2,,,,,,,,,,,Primary,NASDAQ,United States,USD
+207,CON,Concentra Group Holdings Parent Inc,,5734,7777,SMID,Healthcare Services,Post-Acute,,Y,USD,45.61,99,24,3.3,16.2,134,1,,,,,,,,,Primary,NYSE,United States,USD
+208,LFST,Lifestance Health Group Inc,,5630,5887,SMID,Healthcare Services,BH - Facilities,,Y,USD,14.85,95,33,3.5,35.9,111,-4,-6,59,-48,,,,25,8,Primary,NASDAQ,United States,USD
+209,DOCS,"Doximity, Inc.",,5459,4755,SMID,Healthcare Services,HIT,,Y,USD,30.6,65,20,7.2,25.3,-31,-17,90,-16,-33,,,,3,-10,Primary,NYSE,United States,USD
+210,WAY,Waystar Holding Corp,,5431,6633,SMID,Healthcare Services,HIT,,Y,USD,28.23,81,15,5.3,15.0,-14,-11,,,,,,,,,Primary,NASDAQ,United States,USD
+211,NOVT,Novanta Inc.,,5378,6123,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,142.19,81,33,5.6,30.4,19,-22,-9,24,-23,49,34,40,-6,-4,Primary,NASDAQ,United States,USD
+212,LIVN,LivaNova PLC,,5291,5084,SMID,MedTech,Cardiovascular,,Y,USD,96.04,96,20,3.4,18.7,56,33,-10,-7,-36,32,-12,-18,23,2,ADR/Cross-listed,NASDAQ,United Kingdom,USD
+213,MMSI,"Merit Medical Systems, Inc.",,5202,5521,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,86.83,92,19,3.4,15.8,-1,-9,27,8,13,12,78,-44,5,6,Primary,NASDAQ,United States,USD
+214,ADPT,Adaptive Biotechnologies Corporation,,5148,5258,SMID,MedTech,Life Science Tools,,Y,USD,31.8,95,,17.6,,96,171,22,-36,-73,-53,98,,86,2,Primary,NASDAQ,United States,USD
+215,SHC,Sotera Health Company,,5136,6999,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,17.98,91,17,5.7,12.0,2,29,-19,102,-65,-14,,,3,-5,Primary,NASDAQ,United States,USD
+216,RDNT,Radnet Inc,,4959,6382,SMID,Healthcare Services,Imaging,,Y,USD,62.95,77,67,2.7,22.0,-12,2,101,85,-37,54,-4,100,21,16,Primary,NASDAQ,United States,USD
+217,CIGI,Colliers International Group Inc,,4840,7686,SMID,Real Estate,,,Y,USD,94.71,63,12,1.3,10.6,-35,8,8,38,-38,67,14,42,-8,-8,ADR/Cross-listed,NASDAQ,Canada,USD
+218,OPCH,Option Care Health Inc,,4723,5685,SMID,Healthcare Services,Post-Acute,,Y,USD,31.53,86,15,1.0,13.8,-1,37,-31,12,6,82,5,4,-2,2,Primary,NASDAQ,United States,USD
+219,AMP IM,Amplifon S.p.A.,,4527,5678,SMID,MedTech,Hearing Aid,,Y,EUR,13.13,91,15,2.2,15.5,-2,-44,-20,14,-41,40,33,84,-24,-21,Primary,Borsa Italiana,Italy,EUR
+220,BLLN,"BillionToOne, Inc.",,4509,4087,SMID,MedTech,Diagnostics,,Y,USD,94.37,63,58,9.4,78.7,15,,,,,,,,,,Primary,NASDAQ,United States,USD
 221,ITGR,Integer Holdings Corporation,,4317,5647,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,126.97,95,18,3.1,17.7,,,,,,,,,,,Primary,NYSE,United States,USD
-222,ICUI,"ICU Medical, Inc.",,4168,5067,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,166.65,86,17,2.3,14.6,17,-8,56,-37,-34,11,15,-19,19,-6,Primary,NASDAQ,United States,USD
-223,DIA.MI,DiaSorin S.p.A.,,4149,4871,SMID,MedTech,Diagnostics,,Y,EUR,78.66,92,18,3.8,12.7,17,-30,8,-28,-21,-1,48,65,-3,-12,Primary,Borsa Italiana,Italy,EUR
-224,GRAL,"GRAIL, Inc.",,4086,3383,SMID,MedTech,Diagnostics,,Y,USD,90.87,55,,20.3,,6,379,,,,,,,,,Primary,NASDAQ,United States,USD
-225,STVN,Stevanato Group S.p.A.,,4015,4396,SMID,MedTech,Packaging,,Y,USD,14.7,63,20,3.3,13.3,-27,-7,-20,52,-20,,,,-19,-9,ADR/Cross-listed,NYSE,Italy,EUR
-226,KRC,Kilroy Realty Corporation,,3912,8322,SMID,Real Estate,Healthcare Real Estate,,Y,USD,33.31,82,128,7.7,14.2,-6,-2,8,10,-39,19,-29,37,0,-8,Primary,NYSE,United States,USD
-227,IRTC,"iRhythm Holdings, Inc",,3847,4012,SMID,MedTech,Cardiovascular,,Y,USD,114.44,60,73,4.7,87.9,-36,97,-16,14,-20,-50,248,-2,4,1,Primary,NASDAQ,United States,USD
-228,HTFL,"HeartFlow, Inc.",,3709,3567,SMID,MedTech,Diagnostics,AI,Y,USD,42.2,70,,14.9,,45,,,,,,,,,,Primary,NASDAQ,United States,USD
-229,NVST,Envista Holdings Corporation,,3614,4043,SMID,MedTech,Dental,,Y,USD,22.54,74,13,1.4,9.7,4,13,-20,-29,-25,34,14,,-1,-11,Primary,NYSE,United States,USD
-230,PLSE,Pulse Biosciences Inc,,3566,3383,SMID,MedTech,Diversified MedTech,,Y,USD,48.48,82,,2264.3,,253,-21,42,342,-81,-38,78,17,71,25,Primary,NASDAQ,United States,USD
-231,SFZN.SW,Siegfried Holding AG,,3527,4472,SMID,MedTech,Life Science Tools,CDMO,Y,CHF,69.9,69,15,2.9,12.3,-5,-24,15,40,-31,37,40,41,-5,-3,Primary,SIX,Switzerland,CHF
-232,PRVA,Privia Health Group Inc,,3478,3040,SMID,Healthcare Services,VBC,,Y,USD,27.22,94,26,1.2,47.6,15,21,-15,1,-12,,,,6,3,Primary,NASDAQ,United States,USD
-233,SGRY,Surgery Partners Inc,,3432,6392,SMID,Healthcare Services,Outpatient,,Y,USD,26.22,96,87,1.9,10.3,70,-27,-34,15,-48,84,85,60,-7,-11,Primary,NASDAQ,United States,USD
-234,1SXP.DE,SCHOTT Pharma AG & Co. KGaA,,3419,3686,SMID,MedTech,Packaging,,Y,EUR,21.2,81,18,3.3,13.0,41,-40,-25,,,,,,-13,,Primary,XETRA,Germany,EUR
-235,AMBUB DC,Ambu A/S,,3350,3358,SMID,MedTech,Hospital Supply & Equipment,,Y,DKK,90.1,91,23,3.6,24.1,3,-15,-1,18,-49,-34,136,-28,-3,-11,Primary,OMX Copenhagen,Denmark,DKK
-236,TMDX,TransMedics Group Inc,,3195,3569,SMID,MedTech,Diversified MedTech,,Y,USD,91.99,61,38,4.9,27.4,-24,95,-21,28,222,-4,5,,6,35,Primary,NASDAQ,United States,USD
-237,ACHC,Acadia Healthcare Company Inc,,3169,5533,SMID,Healthcare Services,BH - Facilities,,Y,USD,34.09,86,17,1.6,10.3,140,-64,-49,-6,36,21,51,29,-23,-10,Primary,NASDAQ,United States,USD
-238,ATRC,AtriCure Inc,,3151,3061,SMID,MedTech,Cardiovascular,,Y,USD,61.88,92,141,5.2,80.1,56,29,-14,-20,-36,25,71,6,21,-2,Primary,NASDAQ,United States,USD
-239,VCEL,Vericel Corporation,,3150,3071,SMID,MedTech,Orthopedics,,Y,USD,61.73,97,66,9.5,75.7,71,-34,54,35,-33,27,77,0,22,9,Primary,NASDAQ,United States,USD
-240,AFX DE,Carl Zeiss Meditec AG,,3123,3660,SMID,MedTech,Ophthalmology,,Y,EUR,33.32,76,18,1.6,25.3,-15,-11,-54,-15,-36,70,-4,68,-30,-28,Primary,XETRA,Germany,EUR
-241,NHI,National Health Investors Inc,,3058,4055,SMID,Real Estate,Healthcare Real Estate,,Y,USD,62.26,68,21,8.8,13.9,-15,16,31,15,-3,-12,-9,14,9,8,Primary,NYSE,United States,USD
-242,HIMS,Hims & Hers Health Inc,,3045,3894,SMID,Healthcare Services,Consumer,,Y,USD,12.99,33,43,1.4,,-60,34,172,39,-2,-55,47,,15,15,Primary,NYSE,United States,USD
-243,AVAH,Aveanna Healthcare Holdings Inc,,2927,4272,SMID,Healthcare Services,Post-Acute,,Y,USD,13.4,91,15,1.6,12.5,64,79,71,244,-89,,,,79,15,Primary,NASDAQ,United States,USD
-244,GN DC,GN Store Nord A/S,,2857,4262,SMID,MedTech,Hearing Aid,,Y,DKK,138.0,98,31,1.8,17.0,29,-20,-22,8,-61,-15,56,29,-9,-19,Primary,OMX Copenhagen,Denmark,DKK
-245,ONT.L,Oxford Nanopore Technologies PLC,,2805,2622,SMID,MedTech,Diagnostics,NextGen Sequencing,Y,GBp,223.26,93,,8.7,,73,0,-38,-16,-65,,,,4,-20,Primary,LSE,United Kingdom,GBP
-246,VCYT,"Veracyte, Inc.",,2715,2386,SMID,MedTech,Diagnostics,,Y,USD,33.65,55,22,4.1,21.9,-20,6,44,16,-42,-16,75,122,7,-6,Primary,NASDAQ,United States,USD
-247,PGNY,Progyny Inc,,2675,2506,SMID,Healthcare Services,Benefits,,Y,USD,36.33,95,15,1.9,17.9,41,49,-54,19,-38,19,54,,1,-6,Primary,NASDAQ,United States,USD
-248,ARDT,Ardent Health Inc,,2504,4001,SMID,Healthcare Services,Hospitals,,Y,USD,17.96,97,13,0.6,8.1,103,-48,,,,,,,,,Primary,NYSE,United States,USD
-249,DAE,Daetwyler Holding AG,,2475,2964,SMID,MedTech,Packaging,,Y,CHF,126.4,74,18,2.3,12.4,-21,26,-31,8,-54,58,41,53,-12,-18,Primary,SIX,Switzerland,CHF
-250,UFPT,"UFP Technologies, Inc.",,2474,2570,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,319.39,93,26,4.0,21.4,44,-9,42,46,68,51,-6,65,22,37,Primary,NASDAQ,United States,USD
-251,LTC,LTC Properties Inc,,2412,3216,SMID,Real Estate,Healthcare Real Estate,,Y,USD,42.92,91,28,8.3,21.6,32,6,15,-3,11,-7,-8,13,16,11,Primary,NYSE,United States,USD
-252,ALMR,"Alamar Biosciences, Inc.",,2401,2216,SMID,MedTech,Life Science Tools,,Y,USD,34.55,87,,19.4,,,,,,,,,,,,Primary,NASDAQ,United States,USD
-253,NEO,"NeoGenomics, Inc.",,2356,2666,SMID,MedTech,Diagnostics,,Y,USD,18.21,90,59,3.4,117.1,55,-29,2,75,-73,-37,84,132,-1,-12,Primary,NASDAQ,United States,USD
-254,BKD,Brookdale Senior Living Inc,,2321,7499,SMID,Healthcare Services,Post-Acute,Senior Housing,Y,USD,9.7,57,81,2.6,15.8,-10,115,-14,113,-47,16,-39,9,19,15,Primary,NYSE,United States,USD
-255,MOVE,Medacta Group SA,,2321,2625,SMID,MedTech,Orthopedics,,Y,CHF,101.0,57,20,3.5,14.4,-35,47,-15,22,-27,62,21,,-6,-4,Primary,SIX,Switzerland,EUR
-256,CLOV,Clover Health Investments Corp,,2254,1921,SMID,Healthcare Services,Mgd Care,,Y,USD,4.21,75,23,0.7,147.1,79,-25,231,2,-75,-78,,,62,0,Primary,NASDAQ,United States,USD
-257,MD,Pediatrix Medical Group Inc,,2234,2421,SMID,Healthcare Services,Providers,,Y,USD,28.6,85,11,1.2,9.2,34,63,41,-37,-45,11,-12,-16,49,2,Primary,NYSE,United States,USD
-258,ADUS,Addus Homecare Corporation,,2212,2180,SMID,Healthcare Services,Post-Acute,,Y,USD,118.69,90,16,1.5,12.6,11,-14,35,-7,6,-20,20,43,8,6,Primary,NASDAQ,United States,USD
-259,FTRE,Fortrea Holdings Inc,,2122,3020,SMID,Healthcare Services,CRO,,Y,USD,21.99,84,20,1.1,25.6,27,-8,-47,,,,,,-12,,Primary,NASDAQ,United States,USD
-260,AZTA,"Azenta, Inc.",,2098,1827,SMID,MedTech,Life Science Tools,,Y,USD,49.95,97,56,2.9,50.7,50,-33,-23,12,-44,53,63,62,-7,-12,Primary,NASDAQ,United States,USD
-261,MRVI,"Maravai LifeSciences Holdings, Inc.",,2098,2251,SMID,MedTech,Life Science Tools,,Y,USD,8.07,86,,10.6,,148,-40,-17,-54,-66,49,,,9,-28,Primary,NASDAQ,United States,USD
-262,DHC,Diversified Healthcare Trust,,1955,4265,SMID,Real Estate,Healthcare Real Estate,,Y,USD,8.06,83,,2.9,18.2,67,114,-38,495,-78,-24,-50,-22,37,28,Primary,NASDAQ,United States,USD
-263,SDGR,Schrodinger Inc,,1937,1675,SMID,Healthcare Services,Life Science Software,,Y,USD,25.8,76,,6.2,,44,-7,-46,92,-46,-56,,,-9,-8,Primary,NASDAQ,United States,USD
-264,OSSFF,Embla Medical hf.,,1919,2333,SMID,MedTech,Orthopedics,,Y,USD,4.53,85,,2.3,14.7,-15,12,13,-9,-23,-24,6,,8,-6,ADR/Cross-listed,OTC,Iceland,USD
-265,ESTA,Establishment Labs Holdings Inc.,,1901,2094,SMID,MedTech,Aesthetics,,Y,USD,63.73,65,,7.9,,-13,58,78,-61,-3,80,36,1,40,1,Primary,NASDAQ,United States,USD
-266,AGL,Agilon Health Inc,,1777,1570,SMID,Healthcare Services,VBC,,Y,USD,105.79,80,21,0.3,,514,-64,-85,-22,-40,,,,-31,-29,Primary,NYSE,United States,USD
-267,MED,Medartis Holding AG,,1721,1930,SMID,MedTech,Orthopedics,,Y,CHF,120.0,98,50,5.5,57.6,36,56,-33,2,-37,180,6,-21,16,2,Primary,SIX,Switzerland,CHF
-268,BFLY,"Butterfly Network, Inc.",,1693,1589,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,6.33,62,,12.9,,67,22,189,-56,-63,-66,,,90,-3,Primary,NYSE,United States,USD
-269,CERT,"Certara, Inc.",,1678,1762,SMID,Healthcare Services,Life Science Software,,Y,USD,11.0,87,28,4.1,17.4,25,-17,-39,9,-43,-16,,,-13,-17,Primary,NASDAQ,United States,USD
-270,HCSG,Healthcare Services Group Inc,,1678,1527,SMID,Healthcare Services,Post-Acute,,Y,USD,24.88,92,20,0.8,12.5,30,65,12,-14,-29,-35,20,-38,36,9,Primary,NASDAQ,United States,USD
-271,8086.T,Nipro Corporation,,1660,4982,SMID,MedTech,Diversified MedTech,,Y,JPY,1456.5,83,14,1.2,8.0,1,0,38,9,-3,-8,-7,-1,12,8,Primary,TSE,Japan,JPY
-272,PRCT,PROCEPT BioRobotics Corporation,,1652,1511,SMID,MedTech,Urology,,Y,USD,28.72,81,,4.3,,-9,-61,92,1,66,,,,-12,2,Primary,NASDAQ,United States,USD
-273,INSP,"Inspire Medical Systems, Inc.",,1601,1302,SMID,MedTech,Sleep,,Y,USD,55.28,54,37,1.5,22.2,-40,-50,-9,-19,9,22,153,76,-34,-24,Primary,NYSE,United States,USD
-274,ENOV,Enovis Corporation,,1593,2922,SMID,MedTech,Orthopedics,,Y,USD,27.61,87,8,1.3,7.6,4,-39,-22,5,-32,20,5,74,-20,-18,Primary,NYSE,United States,USD
-275,TDOC,Teladoc Health Inc,,1551,1737,SMID,Healthcare Services,HIT,,Y,USD,8.51,86,,0.7,20.3,22,-23,-58,-9,-74,-54,139,69,-25,-39,Primary,NYSE,United States,USD
-276,LMRI,Lumexa Imaging Holdings Inc,,1550,2436,SMID,Healthcare Services,Imaging,,Y,USD,16.12,86,17,2.3,34.9,-13,,,,,,,,,,Primary,NASDAQ,United States,USD
-277,NVCR,Novocure Limited,,1511,1279,SMID,MedTech,Diversified MedTech,,Y,USD,12.93,60,,1.8,,0,-57,100,-80,-2,-57,105,152,-1,-31,Primary,NASDAQ,United States,USD
-278,XRAY,DENTSPLY SIRONA Inc.,,1476,3586,SMID,MedTech,Dental,,Y,USD,7.45,50,6,1.0,7.1,-35,-37,-45,14,-42,7,-7,53,-38,-31,Primary,NASDAQ,United States,USD
-279,OMCL,"Omnicell, Inc.",,1474,1360,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,32.05,58,16,1.1,15.5,-29,2,18,-25,-72,50,47,33,-5,-29,Primary,NASDAQ,United States,USD
-280,ALHC,Alignment Healthcare Inc,,1473,1061,SMID,Healthcare Services,VBC,,Y,USD,7.04,28,13,0.2,14.2,-64,76,31,-27,-16,,,,-4,-11,Primary,NASDAQ,United States,USD
-281,USPH,US Physical Therapy Inc,,1434,1814,SMID,Healthcare Services,Post-Acute,,Y,USD,96.03,94,28,2.2,16.9,26,-10,-3,17,-14,-19,6,13,5,2,Primary,NYSE,United States,USD
-282,GXI,Gerresheimer AG,,1371,3724,SMID,MedTech,Packaging,,Y,EUR,37.08,93,15,1.5,10.8,34,-61,-24,52,-25,-2,29,23,-26,-15,Primary,XETRA,Germany,EUR
-283,PAHC,Phibro Animal Health Corp,,1351,2058,SMID,Healthcare Services,Animal Health,,Y,USD,33.28,55,9,1.3,8.4,-10,81,86,-10,-32,7,-20,-21,46,14,Primary,NASDAQ,United States,USD
-284,NHP,National Healthcare Properties Inc,,1349,2073,SMID,Real Estate,Healthcare Real Estate,Senior Housing REIT,Y,USD,17.27,99,288,5.7,19.6,,,,,,,,,,,Primary,NASDAQ,United States,USD
-285,BBNX,"Beta Bionics, Inc.",,1342,1108,SMID,MedTech,Diabetes,,Y,USD,24.68,76,,8.7,,-19,,,,,,,,,,Primary,NASDAQ,United States,USD
-286,CNMD,CONMED Corporation,,1299,2067,SMID,MedTech,Surgery,,Y,USD,43.58,80,9,1.5,9.6,7,-40,-37,24,-37,27,1,76,-26,-20,Primary,NYSE,United States,USD
-287,AMN,AMN Healthcare Services Inc,,1247,1766,SMID,Healthcare Services,Nurse staffing,,Y,USD,32.34,65,34,0.5,5.2,105,-34,-68,-27,-16,79,10,10,-23,-22,Primary,NYSE,United States,USD
-288,PNTG,Pennant Group Inc,,1235,1705,SMID,Healthcare Services,Post-Acute,,Y,USD,35.14,79,22,1.5,20.4,25,6,91,27,-52,-60,76,,37,12,Primary,NASDAQ,United States,USD
-289,ATEC,"Alphatec Holdings, Inc.",,1209,1723,SMID,MedTech,Orthopedics,,Y,USD,7.88,34,14,2.1,32.6,-63,129,-39,22,8,-21,105,210,-16,-7,Primary,NASDAQ,United States,USD
-290,STAA,STAAR Surgical Company,,1189,1016,SMID,MedTech,Ophthalmology,,Y,USD,23.68,66,21,3.1,32.5,3,-5,-22,-36,-47,15,125,10,-10,-24,Primary,NASDAQ,United States,USD
-291,MPT,"Medical Properties Trust, Inc.",,1166,9827,SMID,Real Estate,Healthcare Real Estate,,Y,USD,1.98,31,,9.0,10.4,-58,35,-12,-50,-49,14,9,39,-21,-33,Primary,NYSE,United States,USD
-292,CVSG.L,CVS Group Plc,,1146,1532,SMID,Healthcare Services,Animal Health,,Y,GBp,1352.0,93,13,1.7,13.0,5,53,-50,-13,-14,49,31,73,-7,-10,Primary,LSE,United Kingdom,GBP
-293,TNDM,"Tandem Diabetes Care, Inc.",,1132,1426,SMID,MedTech,Diabetes,,Y,USD,16.22,55,192,1.3,,-26,-39,22,-34,-70,57,61,57,-17,-35,Primary,NASDAQ,United States,USD
-294,CSTL,"Castle Biosciences, Inc.",,1130,889,SMID,MedTech,Diagnostics,,Y,USD,36.67,83,,2.4,,-6,46,23,-8,-45,-36,95,,22,-3,Primary,NASDAQ,United States,USD
-295,SIBN,"SI-BONE, Inc.",,1103,1000,SMID,MedTech,Orthopedics,,Y,USD,24.46,92,,4.5,,24,41,-33,54,-39,-26,39,3,8,4,Primary,NASDAQ,United States,USD
-296,IART,Integra LifeSciences Holdings Corporation,,1064,2755,SMID,MedTech,Orthopedics,,Y,USD,13.67,67,6,1.7,8.7,10,-45,-48,-22,-16,3,11,29,-32,-27,Primary,NASDAQ,United States,USD
-297,AORT,Artivion Inc,,1041,1399,SMID,MedTech,Cardiovascular,,Y,USD,21.33,44,41,2.9,22.3,-53,60,60,48,-40,-14,-13,-5,5,2,Primary,NYSE,United States,USD
-298,AHCO,Adapthealth Corp,,1002,2971,SMID,Healthcare Services,Post-Acute,,Y,USD,7.34,55,,0.9,5.1,-26,5,31,-62,-21,-35,242,12,-2,-19,Primary,NASDAQ,United States,USD
-299,KIDS,OrthoPediatrics Corp.,,847,914,SMID,MedTech,Orthopedics,,Y,USD,32.44,93,,3.5,809.3,83,-23,-29,-18,-34,45,-12,35,1,-11,Primary,NASDAQ,United States,USD
-300,GMRS,GMR Solutions Inc.,,795,5101,SMID,Healthcare Services,Emergency Medical Services,Patient Transport,Y,USD,11.92,75,6,0.9,4.7,,,,,,,,,,,Primary,NYSE,United States,USD
-301,VREX,Varex Imaging Corporation,,779,1062,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,18.35,98,17,1.2,16.3,58,-20,-29,1,-36,89,-44,26,-4,-9,Primary,NASDAQ,United States,USD
-302,SGHT,"Sight Sciences, Inc.",,772,737,SMID,MedTech,Ophthalmology,,Y,USD,13.89,99,,8.3,,75,118,-29,-58,-31,,,,62,-6,Primary,NASDAQ,United States,USD
-303,INMD,InMode Ltd.,,701,192,SMID,MedTech,Aesthetics,,Y,USD,12.18,73,9,0.5,2.8,-17,-12,-25,-38,-49,197,21,,-18,-29,ADR/Cross-listed,NASDAQ,Israel,USD
-304,OMDA,"Omada Health, Inc.",,688,445,SMID,Healthcare Services,Digital Health,,Y,USD,11.09,44,16,1.3,34.0,-30,,,,,,,,,,Primary,NASDAQ,United States,USD
-305,FLGT,"Fulgent Genetics, Inc.",,685,402,SMID,MedTech,Diagnostics,,Y,USD,24.51,85,,1.2,,-7,42,-36,-3,-70,93,304,307,-3,-25,Primary,NASDAQ,United States,USD
-306,PHR,Phreesia Inc,,683,655,SMID,Healthcare Services,HIT,,Y,USD,10.93,62,7,1.3,13.3,-35,-33,9,-28,-22,-23,104,,-22,-24,Primary,NYSE,United States,USD
-307,GDRX,Goodrx Holdings Inc,,678,843,SMID,Healthcare Services,Pharmacy,,Y,USD,1.97,51,6,1.0,5.6,-27,-42,-31,44,-86,-19,,,-32,-43,Primary,NASDAQ,United States,USD
-308,STRW,Strawberry Fields Reit Inc,,663,1405,SMID,Real Estate,Healthcare Real Estate,,Y,USD,11.67,79,13,8.8,10.5,-6,30,44,,,,,,21,,Primary,NYSE,United States,USD
-309,TCMD,Tactile Systems Technology Inc,,658,600,SMID,MedTech,Diversified MedTech,,Y,USD,29.36,78,20,1.7,14.8,1,69,20,25,-40,-58,-33,48,29,8,Primary,NASDAQ,United States,USD
-310,MOBI,"Mobia Medical, Inc.",,623,470,SMID,MedTech,Neuromodulation,Stroke Recovery,Y,USD,18.68,94,,9.1,,,,,,,,,,,,Primary,NASDAQ,United States,USD
-311,MYGN,"Myriad Genetics, Inc.",,573,675,SMID,MedTech,Diagnostics,,Y,USD,5.97,83,,0.8,,-3,-55,-28,32,-47,40,-27,-6,-34,-25,Primary,NASDAQ,United States,USD
-312,XRN,Chiron Real Estate Inc,,568,1208,SMID,Real Estate,Healthcare Real Estate,,Y,USD,39.22,100,,7.7,13.6,22,-4,-24,28,-42,45,6,60,-2,-6,Primary,NYSE,United States,USD
-313,QDEL,QuidelOrtho Corporation,,528,3478,SMID,MedTech,Diagnostics,,Y,USD,7.69,22,6,1.3,7.6,-73,-36,-40,-14,-37,-25,139,54,-52,-46,Primary,NASDAQ,United States,USD
-314,HAPV3.SA,Hapvida Participacoes e Investimentos SA,,465,1880,SMID,Healthcare Services,Ex-US Facilities,,Y,BRL,5.56,33,5,0.3,4.1,-62,-56,-50,-12,-51,-32,20,107,-56,-49,Primary,B3,Brazil,BRL
-315,PACB,"Pacific Biosciences of California, Inc.",,460,969,SMID,MedTech,Life Science Tools,Genomics / Sequencing,Y,USD,1.47,43,,6.0,,-21,2,-81,20,-60,-21,405,-31,-46,-41,Primary,NASDAQ,United States,USD
-316,EVH,Evolent Health Inc,,457,1282,SMID,Healthcare Services,VBC,,Y,USD,4.04,65,10,0.5,22.9,1,-64,-66,18,1,73,77,-55,-49,-31,Primary,NYSE,United States,USD
-317,CHCT,Community Healthcare Trust Inc,,450,998,SMID,Real Estate,Healthcare Real Estate,,Y,USD,15.66,82,39,7.9,12.5,6,-4,-21,-22,-21,4,14,55,-7,-12,Primary,NYSE,United States,USD
-318,SRTA,"Strata Critical Medical, Inc.",,417,379,SMID,Healthcare Services,Medical Logistics,,Y,USD,4.67,72,,1.4,43.2,-3,13,20,-1,-59,-20,13,,11,-11,Primary,NASDAQ,United States,USD
-319,VMD,Viemed Healthcare Inc,,351,350,SMID,Healthcare Services,Post-Acute,,Y,USD,9.26,73,23,1.1,6.2,25,-7,2,4,45,-33,25,,6,11,Primary,NASDAQ,United States,USD
-320,RXST,"RxSight, Inc.",,279,35,SMID,MedTech,Ophthalmology,,Y,USD,6.66,53,,0.3,,-36,-70,-15,218,13,,,,-45,-8,Primary,NASDAQ,United States,USD
-321,SECARE SS,Swedencare AB,,275,427,SMID,Healthcare Services,Animal Health,,Y,SEK,18.1,45,11,1.6,9.6,-52,-20,-21,100,-80,137,254,102,-33,-33,Primary,OMX Stockholm,Sweden,SEK
-322,AUNA,Auna SA,,261,1176,SMID,Healthcare Services,Ex-US Facilities,,Y,USD,3.53,56,4,0.8,5.2,-28,-28,,,,,,,,,ADR/Cross-listed,NYSE,Luxembourg,PEN
-323,OFIX,Orthofix Medical Inc.,,258,434,SMID,MedTech,Orthopedics,,Y,USD,6.33,39,35,0.5,10.6,-58,-13,30,-34,-34,-28,-7,-12,-21,-27,Primary,NASDAQ,United States,USD
-324,AMWL,American Well Corp,,203,24,SMID,Healthcare Services,HIT,,Y,USD,11.79,78,,0.1,,140,-32,-76,-47,-53,-76,,,-23,-38,Primary,NYSE,United States,USD
-325,CYH,Community Health Systems Inc,,193,10247,SMID,Healthcare Services,Hospitals,,Y,USD,1.37,35,,0.9,8.3,-56,4,-4,-28,-68,79,156,3,-24,-36,Primary,NYSE,United States,USD
-326,DH,Definitive Healthcare Corp,,145,119,SMID,Healthcare Services,HIT,,Y,USD,1.35,47,7,0.5,3.6,-53,-30,-59,-10,-60,,,,-47,-45,Primary,NASDAQ,United States,USD
-327,HCAT,Health Catalyst Inc,,97,34,SMID,Healthcare Services,HIT,,Y,USD,1.28,50,,0.1,6.2,-46,-66,-24,-13,-73,-9,25,,-47,-49,Primary,NASDAQ,United States,USD
-328,HYPR,Hyperfine Inc,,66,43,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,0.63,32,,2.2,,-36,11,-21,33,-88,,,,-17,-42,Primary,NASDAQ,United States,USD
-329,SOM.AX,SomnoMed Limited,,51,43,SMID,MedTech,Sleep,,Y,AUD,0.36,45,15,0.6,22.2,-54,68,-8,-59,-45,12,-17,60,-6,-30,Primary,ASX,Australia,AUD
-330,DCGO,DocGo Inc,,20,26,SMID,Healthcare Services,HIT,,Y,USD,0.19,20,38,0.1,,-78,-79,-24,-21,-24,-8,,,-66,-53,Primary,NASDAQ,United States,USD
-331,NNOX,Nano-X Imaging Ltd.,,18,-1,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,0.21,6,,,,-92,-61,13,-14,-49,-68,,,-68,-59,ADR/Cross-listed,NASDAQ,Israel,USD
-332,ACCH,Accendra Health (fma Owens and Minor),,8,1833,SMID,Healthcare Services,Post-Acute,,Y,USD,2.98,64,,0.7,7.5,-96,-79,-32,-1,-55,61,424,-18,-83,-70,Primary,OTC,United States,USD
+222,GRAL,"GRAIL, Inc.",,4313,3610,SMID,MedTech,Diagnostics,,Y,USD,90.39,54,,21.7,,6,379,,,,,,,,,Primary,NASDAQ,United States,USD
+223,ICUI,"ICU Medical, Inc.",,4265,5164,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,170.53,88,18,2.4,14.9,20,-8,56,-37,-34,11,15,-19,20,-6,Primary,NASDAQ,United States,USD
+224,DIA.MI,DiaSorin S.p.A.,,4212,4933,SMID,MedTech,Diagnostics,,Y,EUR,79.78,93,18,3.8,12.9,18,-30,8,-28,-21,-1,48,65,-4,-12,Primary,Borsa Italiana,Italy,EUR
+225,STVN,Stevanato Group S.p.A.,,4193,4573,SMID,MedTech,Packaging,,Y,USD,15.35,66,21,3.4,13.8,-23,-7,-20,52,-20,,,,-17,-8,ADR/Cross-listed,NYSE,Italy,EUR
+226,IRTC,"iRhythm Holdings, Inc",,4143,4308,SMID,MedTech,Cardiovascular,,Y,USD,123.25,64,79,5.0,94.4,-31,97,-16,14,-20,-50,248,-2,5,1,Primary,NASDAQ,United States,USD
+227,KRC,Kilroy Realty Corporation,,4005,8415,SMID,Real Estate,Healthcare Real Estate,,Y,USD,34.1,83,131,7.7,14.3,-4,-2,8,10,-39,19,-29,37,0,-7,Primary,NYSE,United States,USD
+228,HTFL,"HeartFlow, Inc.",,3886,3745,SMID,MedTech,Diagnostics,AI,Y,USD,44.22,73,,15.7,,52,,,,,,,,,,Primary,NASDAQ,United States,USD
+229,NVST,Envista Holdings Corporation,,3779,4208,SMID,MedTech,Dental,,Y,USD,23.57,77,14,1.5,10.1,9,13,-20,-29,-25,34,14,,-1,-12,Primary,NYSE,United States,USD
+230,SFZN.SW,Siegfried Holding AG,,3632,4585,SMID,MedTech,Life Science Tools,CDMO,Y,CHF,71.4,70,15,2.9,12.5,-4,-24,15,40,-31,37,40,41,-5,-4,Primary,SIX,Switzerland,CHF
+231,SGRY,Surgery Partners Inc,,3632,6592,SMID,Healthcare Services,Outpatient,,Y,USD,27.75,100,92,2.0,10.6,80,-27,-34,15,-48,84,85,60,-5,-12,Primary,NASDAQ,United States,USD
+232,1SXP.DE,SCHOTT Pharma AG & Co. KGaA,,3615,3882,SMID,MedTech,Packaging,,Y,EUR,22.4,85,19,3.4,13.7,50,-40,-25,,,,,,-12,,Primary,XETRA,Germany,EUR
+233,AMBUB DC,Ambu A/S,,3445,3453,SMID,MedTech,Hospital Supply & Equipment,,Y,DKK,92.65,93,24,3.7,24.8,6,-15,-1,18,-49,-34,136,-28,-3,-11,Primary,OMX Copenhagen,Denmark,DKK
+234,TMDX,TransMedics Group Inc,,3432,3806,SMID,MedTech,Diversified MedTech,,Y,USD,98.8,65,41,5.2,29.3,-19,95,-21,28,222,-4,5,,8,36,Primary,NASDAQ,United States,USD
+235,ACHC,Acadia Healthcare Company Inc,,3404,5768,SMID,Healthcare Services,BH - Facilities,,Y,USD,36.62,92,18,1.7,10.8,158,-64,-49,-6,36,21,51,29,-22,-9,Primary,NASDAQ,United States,USD
+236,PRVA,Privia Health Group Inc,,3385,2947,SMID,Healthcare Services,VBC,,Y,USD,26.49,92,25,1.2,46.2,12,21,-15,1,-12,,,,4,0,Primary,NASDAQ,United States,USD
+237,PLSE,Pulse Biosciences Inc,,3281,3098,SMID,MedTech,Diversified MedTech,,Y,USD,44.61,76,,2073.8,,225,-21,42,342,-81,-38,78,17,52,23,Primary,NASDAQ,United States,USD
+238,VCEL,Vericel Corporation,,3225,3145,SMID,MedTech,Orthopedics,,Y,USD,63.19,98,67,9.7,77.5,75,-34,54,35,-33,27,77,0,22,9,Primary,NASDAQ,United States,USD
+239,NHI,National Health Investors Inc,,3220,4218,SMID,Real Estate,Healthcare Real Estate,,Y,USD,65.57,72,22,9.2,14.4,-11,16,31,15,-3,-12,-9,14,10,9,Primary,NYSE,United States,USD
+240,AFX DE,Carl Zeiss Meditec AG,,3116,3653,SMID,MedTech,Ophthalmology,,Y,EUR,33.22,76,18,1.6,25.3,-15,-11,-54,-15,-36,70,-4,68,-30,-28,Primary,XETRA,Germany,EUR
+241,HIMS,Hims & Hers Health Inc,,3108,3957,SMID,Healthcare Services,Consumer,,Y,USD,13.26,34,44,1.4,,-59,34,172,39,-2,-55,47,,16,15,Primary,NYSE,United States,USD
+242,ATRC,AtriCure Inc,,3065,2975,SMID,MedTech,Cardiovascular,,Y,USD,60.19,90,139,5.0,77.9,52,29,-14,-20,-36,25,71,6,18,-4,Primary,NASDAQ,United States,USD
+243,GN DC,GN Store Nord A/S,,2980,4385,SMID,MedTech,Hearing Aid,,Y,DKK,143.95,100,30,1.9,17.5,35,-20,-22,8,-61,-15,56,29,-7,-18,Primary,OMX Copenhagen,Denmark,DKK
+244,AVAH,Aveanna Healthcare Holdings Inc,,2848,4193,SMID,Healthcare Services,Post-Acute,,Y,USD,13.04,89,14,1.6,12.2,60,79,71,244,-89,,,,68,13,Primary,NASDAQ,United States,USD
+245,PGNY,Progyny Inc,,2824,2654,SMID,Healthcare Services,Benefits,,Y,USD,38.34,99,16,2.0,18.9,49,49,-54,19,-38,19,54,,0,-6,Primary,NASDAQ,United States,USD
+246,VCYT,"Veracyte, Inc.",,2805,2475,SMID,MedTech,Diagnostics,,Y,USD,34.76,57,22,4.3,22.7,-17,6,44,16,-42,-16,75,122,7,-3,Primary,NASDAQ,United States,USD
+247,ONT.L,Oxford Nanopore Technologies PLC,,2798,2615,SMID,MedTech,Diagnostics,NextGen Sequencing,Y,GBp,222.8,93,,8.7,,74,0,-38,-16,-65,,,,3,-21,Primary,LSE,United Kingdom,GBP
+248,DAE,Daetwyler Holding AG,,2649,3142,SMID,MedTech,Packaging,,Y,CHF,134.2,78,20,2.4,13.1,-16,26,-31,8,-54,58,41,53,-10,-18,Primary,SIX,Switzerland,CHF
+249,BKD,Brookdale Senior Living Inc,,2589,7767,SMID,Healthcare Services,Post-Acute,Senior Housing,Y,USD,10.82,63,90,2.7,16.4,0,115,-14,113,-47,16,-39,9,24,16,Primary,NYSE,United States,USD
+250,LTC,LTC Properties Inc,,2535,3340,SMID,Real Estate,Healthcare Real Estate,,Y,USD,45.12,96,30,8.6,22.5,39,6,15,-3,11,-7,-8,13,19,13,Primary,NYSE,United States,USD
+251,ARDT,Ardent Health Inc,,2515,4013,SMID,Healthcare Services,Hospitals,,Y,USD,18.04,97,13,0.6,8.1,104,-48,,,,,,,,,Primary,NYSE,United States,USD
+252,UFPT,"UFP Technologies, Inc.",,2496,2592,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,322.24,94,27,4.0,21.6,45,-9,42,46,68,51,-6,65,22,36,Primary,NASDAQ,United States,USD
+253,MOVE,Medacta Group SA,,2437,2742,SMID,MedTech,Orthopedics,,Y,CHF,105.2,59,21,3.6,15.0,-32,47,-15,22,-27,62,21,,-6,-5,Primary,SIX,Switzerland,EUR
+254,NEO,"NeoGenomics, Inc.",,2368,2678,SMID,MedTech,Diagnostics,,Y,USD,18.3,91,59,3.4,117.6,56,-29,2,75,-73,-37,84,132,-4,-12,Primary,NASDAQ,United States,USD
+255,ALMR,"Alamar Biosciences, Inc.",,2360,2176,SMID,MedTech,Life Science Tools,,Y,USD,33.97,86,,19.1,,,,,,,,,,,,Primary,NASDAQ,United States,USD
+256,FTRE,Fortrea Holdings Inc,,2220,3117,SMID,Healthcare Services,CRO,,Y,USD,23.0,88,21,1.2,26.4,33,-8,-47,,,,,,-13,,Primary,NASDAQ,United States,USD
+257,MD,Pediatrix Medical Group Inc,,2218,2404,SMID,Healthcare Services,Providers,,Y,USD,28.39,84,11,1.2,9.2,33,63,41,-37,-45,11,-12,-16,44,1,Primary,NYSE,United States,USD
+258,ADUS,Addus Homecare Corporation,,2196,2165,SMID,Healthcare Services,Post-Acute,,Y,USD,117.84,90,16,1.4,12.5,10,-14,35,-7,6,-20,20,43,7,5,Primary,NASDAQ,United States,USD
+259,MRVI,"Maravai LifeSciences Holdings, Inc.",,2139,2292,SMID,MedTech,Life Science Tools,,Y,USD,8.23,87,,10.8,,153,-40,-17,-54,-66,49,,,8,-28,Primary,NASDAQ,United States,USD
+260,AZTA,"Azenta, Inc.",,2132,1861,SMID,MedTech,Life Science Tools,,Y,USD,50.76,98,57,3.0,51.6,53,-33,-23,12,-44,53,63,62,-8,-13,Primary,NASDAQ,United States,USD
+261,CLOV,Clover Health Investments Corp,,2120,1788,SMID,Healthcare Services,Mgd Care,,Y,USD,3.96,71,22,0.7,136.9,69,-25,231,2,-75,-78,,,58,-1,Primary,NASDAQ,United States,USD
+262,DHC,Diversified Healthcare Trust,,2040,4350,SMID,Real Estate,Healthcare Real Estate,,Y,USD,8.41,87,,2.9,18.6,74,114,-38,495,-78,-24,-50,-22,34,28,Primary,NASDAQ,United States,USD
+263,ESTA,Establishment Labs Holdings Inc.,,1962,2156,SMID,MedTech,Aesthetics,,Y,USD,65.79,67,,8.2,,-10,58,78,-61,-3,80,36,1,39,1,Primary,NASDAQ,United States,USD
+264,SDGR,Schrodinger Inc,,1822,1560,SMID,Healthcare Services,Life Science Software,,Y,USD,24.27,71,,5.8,,36,-7,-46,92,-46,-56,,,-12,-8,Primary,NASDAQ,United States,USD
+265,8086.T,Nipro Corporation,,1805,5121,SMID,MedTech,Diversified MedTech,,Y,JPY,1587.0,90,15,1.2,8.2,10,0,38,9,-3,-8,-7,-1,16,10,Primary,TSE,Japan,JPY
+266,PRCT,PROCEPT BioRobotics Corporation,,1784,1642,SMID,MedTech,Urology,,Y,USD,31.0,88,,4.7,,-1,-61,92,1,66,,,,-10,3,Primary,NASDAQ,United States,USD
+267,MED,Medartis Holding AG,,1776,1986,SMID,MedTech,Orthopedics,,Y,CHF,122.8,99,43,5.6,58.8,39,56,-33,2,-37,180,6,-21,17,1,Primary,SIX,Switzerland,CHF
+268,HCSG,Healthcare Services Group Inc,,1746,1595,SMID,Healthcare Services,Post-Acute,,Y,USD,25.89,96,21,0.8,13.1,35,65,12,-14,-29,-35,20,-38,36,10,Primary,NASDAQ,United States,USD
+269,OSSFF,Embla Medical hf.,,1688,2102,SMID,MedTech,Orthopedics,,Y,USD,3.98,75,,2.1,13.3,-25,12,13,-9,-23,-24,6,,-2,-8,ADR/Cross-listed,OTC,Iceland,USD
+270,ENOV,Enovis Corporation,,1674,3003,SMID,MedTech,Orthopedics,,Y,USD,29.01,92,8,1.3,7.8,9,-39,-22,5,-32,20,5,74,-20,-18,Primary,NYSE,United States,USD
+271,CERT,"Certara, Inc.",,1647,1732,SMID,Healthcare Services,Life Science Software,,Y,USD,10.8,86,28,4.1,17.1,23,-17,-39,9,-43,-16,,,-15,-18,Primary,NASDAQ,United States,USD
+272,INSP,"Inspire Medical Systems, Inc.",,1571,1271,SMID,MedTech,Sleep,,Y,USD,54.23,53,37,1.4,21.7,-41,-50,-9,-19,9,22,153,76,-35,-26,Primary,NYSE,United States,USD
+273,TDOC,Teladoc Health Inc,,1555,1740,SMID,Healthcare Services,HIT,,Y,USD,8.53,86,,0.7,20.3,22,-23,-58,-9,-74,-54,139,69,-27,-38,Primary,NYSE,United States,USD
+274,AGL,Agilon Health Inc,,1554,1348,SMID,Healthcare Services,VBC,,Y,USD,92.54,70,18,0.2,,437,-64,-85,-22,-40,,,,-33,-33,Primary,NYSE,United States,USD
+275,XRAY,DENTSPLY SIRONA Inc.,,1544,3654,SMID,MedTech,Dental,,Y,USD,7.79,53,7,1.0,7.2,-32,-37,-45,14,-42,7,-7,53,-38,-31,Primary,NASDAQ,United States,USD
+276,NVCR,Novocure Limited,,1526,1294,SMID,MedTech,Diversified MedTech,,Y,USD,13.05,61,,1.8,,1,-57,100,-80,-2,-57,105,152,-1,-31,Primary,NASDAQ,United States,USD
+277,BFLY,"Butterfly Network, Inc.",,1519,1415,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,5.68,56,,11.5,,49,22,189,-56,-63,-66,,,75,-5,Primary,NYSE,United States,USD
+278,LMRI,Lumexa Imaging Holdings Inc,,1488,2375,SMID,Healthcare Services,Imaging,,Y,USD,15.48,83,17,2.2,34.1,-16,,,,,,,,,,Primary,NASDAQ,United States,USD
+279,NHP,National Healthcare Properties Inc,,1480,2205,SMID,Real Estate,Healthcare Real Estate,Senior Housing REIT,Y,USD,17.6,100,,6.1,20.9,,,,,,,,,,,Primary,NASDAQ,United States,USD
+280,ALHC,Alignment Healthcare Inc,,1480,1067,SMID,Healthcare Services,VBC,,Y,USD,7.07,28,13,0.2,14.2,-64,76,31,-27,-16,,,,-7,-12,Primary,NASDAQ,United States,USD
+281,OMCL,"Omnicell, Inc.",,1479,1365,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,32.16,58,16,1.1,15.5,-29,2,18,-25,-72,50,47,33,-6,-29,Primary,NASDAQ,United States,USD
+282,USPH,US Physical Therapy Inc,,1460,1840,SMID,Healthcare Services,Post-Acute,,Y,USD,97.77,96,29,2.2,17.2,28,-10,-3,17,-14,-19,6,13,3,2,Primary,NYSE,United States,USD
+283,PAHC,Phibro Animal Health Corp,,1441,2147,SMID,Healthcare Services,Animal Health,,Y,USD,35.49,59,9,1.4,8.8,-4,81,86,-10,-32,7,-20,-21,50,14,Primary,NASDAQ,United States,USD
+284,BBNX,"Beta Bionics, Inc.",,1427,1193,SMID,MedTech,Diabetes,,Y,USD,26.25,81,,9.4,,-14,,,,,,,,,,Primary,NASDAQ,United States,USD
+285,GXI,Gerresheimer AG,,1400,3754,SMID,MedTech,Packaging,,Y,EUR,37.82,95,15,1.5,10.9,37,-61,-24,52,-25,-2,29,23,-26,-14,Primary,XETRA,Germany,EUR
+286,CNMD,CONMED Corporation,,1315,2083,SMID,MedTech,Surgery,,Y,USD,44.11,80,9,1.5,9.7,9,-40,-37,24,-37,27,1,76,-26,-20,Primary,NYSE,United States,USD
+287,STAA,STAAR Surgical Company,,1260,1087,SMID,MedTech,Ophthalmology,,Y,USD,25.09,70,22,3.3,34.8,9,-5,-22,-36,-47,15,125,10,-7,-24,Primary,NASDAQ,United States,USD
+288,ATEC,"Alphatec Holdings, Inc.",,1251,1765,SMID,MedTech,Orthopedics,,Y,USD,8.16,35,14,2.1,33.4,-61,129,-39,22,8,-21,105,210,-19,-8,Primary,NASDAQ,United States,USD
+289,MPT,"Medical Properties Trust, Inc.",,1225,9886,SMID,Real Estate,Healthcare Real Estate,,Y,USD,2.08,32,,9.1,10.5,-56,35,-12,-50,-49,14,9,39,-19,-33,Primary,NYSE,United States,USD
+290,PNTG,Pennant Group Inc,,1218,1689,SMID,Healthcare Services,Post-Acute,,Y,USD,34.68,78,22,1.4,20.2,23,6,91,27,-52,-60,76,,35,10,Primary,NASDAQ,United States,USD
+291,AMN,AMN Healthcare Services Inc,,1208,1727,SMID,Healthcare Services,Nurse staffing,,Y,USD,31.32,63,33,0.5,5.1,99,-34,-68,-27,-16,79,10,10,-25,-24,Primary,NYSE,United States,USD
+292,TNDM,"Tandem Diabetes Care, Inc.",,1195,1488,SMID,MedTech,Diabetes,,Y,USD,17.12,58,202,1.4,,-22,-39,22,-34,-70,57,61,57,-17,-35,Primary,NASDAQ,United States,USD
+293,CVSG.L,CVS Group Plc,,1179,1565,SMID,Healthcare Services,Animal Health,,Y,GBp,1392.0,96,13,1.7,13.2,8,53,-50,-13,-14,49,31,73,-7,-9,Primary,LSE,United Kingdom,GBP
+294,SIBN,"SI-BONE, Inc.",,1140,1037,SMID,MedTech,Orthopedics,,Y,USD,25.27,95,,4.7,,28,41,-33,54,-39,-26,39,3,6,3,Primary,NASDAQ,United States,USD
+295,IART,Integra LifeSciences Holdings Corporation,,1102,2794,SMID,MedTech,Orthopedics,,Y,USD,14.17,69,6,1.7,8.8,14,-45,-48,-22,-16,3,11,29,-32,-27,Primary,NASDAQ,United States,USD
+296,CSTL,"Castle Biosciences, Inc.",,1081,840,SMID,MedTech,Diagnostics,,Y,USD,35.08,79,,2.2,,-10,46,23,-8,-45,-36,95,,17,-4,Primary,NASDAQ,United States,USD
+297,AHCO,Adapthealth Corp,,1065,3034,SMID,Healthcare Services,Post-Acute,,Y,USD,7.8,58,,0.9,5.3,-22,5,31,-62,-21,-35,242,12,3,-20,Primary,NASDAQ,United States,USD
+298,AORT,Artivion Inc,,1053,1412,SMID,MedTech,Cardiovascular,,Y,USD,21.59,46,42,2.9,22.5,-53,60,60,48,-40,-14,-13,-5,6,1,Primary,NYSE,United States,USD
+299,GMRS,GMR Solutions Inc.,,856,5162,SMID,Healthcare Services,Emergency Medical Services,Patient Transport,Y,USD,12.84,80,7,0.9,4.8,,,,,,,,,,,Primary,NYSE,United States,USD
+300,KIDS,OrthoPediatrics Corp.,,841,908,SMID,MedTech,Orthopedics,,Y,USD,32.22,92,,3.4,804.2,81,-23,-29,-18,-34,45,-12,35,-3,-12,Primary,NASDAQ,United States,USD
+301,SGHT,"Sight Sciences, Inc.",,813,777,SMID,MedTech,Ophthalmology,,Y,USD,14.62,98,,8.8,,84,118,-29,-58,-31,,,,59,-5,Primary,NASDAQ,United States,USD
+302,VREX,Varex Imaging Corporation,,778,1060,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,18.32,98,17,1.2,16.3,57,-20,-29,1,-36,89,-44,26,-3,-10,Primary,NASDAQ,United States,USD
+303,GDRX,Goodrx Holdings Inc,,740,905,SMID,Healthcare Services,Pharmacy,,Y,USD,2.15,55,7,1.1,6.1,-21,-42,-31,44,-86,-19,,,-31,-42,Primary,NASDAQ,United States,USD
+304,INMD,InMode Ltd.,,703,194,SMID,MedTech,Aesthetics,,Y,USD,12.22,73,9,0.5,2.9,-17,-12,-25,-38,-49,197,21,,-19,-30,ADR/Cross-listed,NASDAQ,Israel,USD
+305,OMDA,"Omada Health, Inc.",,698,455,SMID,Healthcare Services,Digital Health,,Y,USD,11.25,44,16,1.4,34.8,-29,,,,,,,,,,Primary,NASDAQ,United States,USD
+306,PHR,Phreesia Inc,,695,668,SMID,Healthcare Services,HIT,,Y,USD,11.13,63,8,1.3,13.6,-34,-33,9,-28,-22,-23,104,,-21,-24,Primary,NYSE,United States,USD
+307,FLGT,"Fulgent Genetics, Inc.",,691,409,SMID,MedTech,Diagnostics,,Y,USD,24.75,85,,1.2,,-6,42,-36,-3,-70,93,304,307,-6,-24,Primary,NASDAQ,United States,USD
+308,STRW,Strawberry Fields Reit Inc,,673,1414,SMID,Real Estate,Healthcare Real Estate,,Y,USD,11.84,80,13,8.8,10.6,-5,30,44,,,,,,21,,Primary,NYSE,United States,USD
+309,TCMD,Tactile Systems Technology Inc,,659,601,SMID,MedTech,Diversified MedTech,,Y,USD,29.41,78,20,1.7,14.8,1,69,20,25,-40,-58,-33,48,27,8,Primary,NASDAQ,United States,USD
+310,MOBI,"Mobia Medical, Inc.",,622,470,SMID,MedTech,Neuromodulation,Stroke Recovery,Y,USD,18.66,90,,9.0,,,,,,,,,,,,Primary,NASDAQ,United States,USD
+311,QDEL,QuidelOrtho Corporation,,578,3528,SMID,MedTech,Diagnostics,,Y,USD,8.42,24,6,1.4,7.7,-71,-36,-40,-14,-37,-25,139,54,-52,-43,Primary,NASDAQ,United States,USD
+312,MYGN,"Myriad Genetics, Inc.",,554,657,SMID,MedTech,Diagnostics,,Y,USD,5.78,81,,0.8,,-6,-55,-28,32,-47,40,-27,-6,-34,-27,Primary,NASDAQ,United States,USD
+313,XRN,Chiron Real Estate Inc,,554,1194,SMID,Real Estate,Healthcare Real Estate,,Y,USD,38.25,97,,7.6,13.5,20,-4,-24,28,-42,45,6,60,-5,-7,Primary,NYSE,United States,USD
+314,PACB,"Pacific Biosciences of California, Inc.",,526,1035,SMID,MedTech,Life Science Tools,Genomics / Sequencing,Y,USD,1.68,49,,6.4,,-10,2,-81,20,-60,-21,405,-31,-45,-40,Primary,NASDAQ,United States,USD
+315,CHCT,Community Healthcare Trust Inc,,456,1004,SMID,Real Estate,Healthcare Real Estate,,Y,USD,15.88,83,40,8.0,12.6,7,-4,-21,-22,-21,4,14,55,-7,-12,Primary,NYSE,United States,USD
+316,EVH,Evolent Health Inc,,455,1279,SMID,Healthcare Services,VBC,,Y,USD,4.02,64,10,0.5,22.8,0,-64,-66,18,1,73,77,-55,-50,-32,Primary,NYSE,United States,USD
+317,HAPV3.SA,Hapvida Participacoes e Investimentos SA,,434,1857,SMID,Healthcare Services,Ex-US Facilities,,Y,BRL,5.16,31,5,0.3,4.1,-65,-56,-50,-12,-51,-32,20,107,-57,-50,Primary,B3,Brazil,BRL
+318,SRTA,"Strata Critical Medical, Inc.",,403,365,SMID,Healthcare Services,Medical Logistics,,Y,USD,4.51,69,,1.3,41.6,-6,13,20,-1,-59,-20,13,,10,-13,Primary,NASDAQ,United States,USD
+319,VMD,Viemed Healthcare Inc,,351,351,SMID,Healthcare Services,Post-Acute,,Y,USD,9.27,74,23,1.1,6.2,25,-7,2,4,45,-33,25,,5,11,Primary,NASDAQ,United States,USD
+320,RXST,"RxSight, Inc.",,300,55,SMID,MedTech,Ophthalmology,,Y,USD,7.15,62,,0.5,,-31,-70,-15,218,13,,,,-43,-8,Primary,NASDAQ,United States,USD
+321,SECARE SS,Swedencare AB,,290,442,SMID,Healthcare Services,Animal Health,,Y,SEK,19.0,48,12,1.7,9.9,-50,-20,-21,100,-80,137,254,102,-32,-33,Primary,OMX Stockholm,Sweden,SEK
+322,AUNA,Auna SA,,267,1178,SMID,Healthcare Services,Ex-US Facilities,,Y,USD,3.61,57,4,0.8,5.2,-27,-28,,,,,,,,,ADR/Cross-listed,NYSE,Luxembourg,PEN
+323,OFIX,Orthofix Medical Inc.,,251,427,SMID,MedTech,Orthopedics,,Y,USD,6.16,38,34,0.5,10.4,-59,-13,30,-34,-34,-28,-7,-12,-24,-28,Primary,NASDAQ,United States,USD
+324,AMWL,American Well Corp,,224,46,SMID,Healthcare Services,HIT,,Y,USD,13.03,86,,0.2,,165,-32,-76,-47,-53,-76,,,-24,-37,Primary,NYSE,United States,USD
+325,CYH,Community Health Systems Inc,,193,10247,SMID,Healthcare Services,Hospitals,,Y,USD,1.37,35,,0.9,8.3,-56,4,-4,-28,-68,79,156,3,-25,-37,Primary,NYSE,United States,USD
+326,DH,Definitive Healthcare Corp,,124,98,SMID,Healthcare Services,HIT,,Y,USD,1.16,40,6,0.4,3.0,-60,-30,-59,-10,-60,,,,-51,-47,Primary,NASDAQ,United States,USD
+327,HCAT,Health Catalyst Inc,,96,33,SMID,Healthcare Services,HIT,,Y,USD,1.26,50,,0.1,5.9,-47,-66,-24,-13,-73,-9,25,,-49,-50,Primary,NASDAQ,United States,USD
+328,HYPR,Hyperfine Inc,,57,33,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,0.54,28,,1.8,,-45,11,-21,33,-88,,,,-21,-43,Primary,NASDAQ,United States,USD
+329,SOM.AX,SomnoMed Limited,,52,45,SMID,MedTech,Sleep,,Y,AUD,0.36,46,15,0.6,22.7,-53,68,-8,-59,-45,12,-17,60,-8,-30,Primary,ASX,Australia,AUD
+330,DCGO,DocGo Inc,,19,24,SMID,Healthcare Services,HIT,,Y,USD,0.18,19,36,0.1,,-79,-79,-24,-21,-24,-8,,,-68,-54,Primary,NASDAQ,United States,USD
+331,NNOX,Nano-X Imaging Ltd.,,10,-8,SMID,MedTech,Hospital Supply & Equipment,,Y,USD,0.13,4,,,,-95,-61,13,-14,-49,-68,,,-73,-63,ADR/Cross-listed,NASDAQ,Israel,USD
+332,ACCH,Accendra Health (fma Owens and Minor),,6,1831,SMID,Healthcare Services,Post-Acute,,Y,USD,2.32,2,,0.7,7.5,-97,-79,-32,-1,-55,61,424,-18,-84,-72,Primary,OTC,United States,USD
